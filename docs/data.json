@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:53+09:00",
+ "updated": "2026-12-26T04:52+09:00",
  "categories": {
   "it": "IT・テック",
   "world": "世界情勢",
@@ -9,17 +9,32 @@
  "trends": [
   {
    "word": "AI",
-   "count": 44,
+   "count": 51,
    "category": "it"
-  },
-  {
-   "word": "Christmas",
-   "count": 24,
-   "category": "world"
   },
   {
    "word": "トランプ",
    "count": 12,
+   "category": "world"
+  },
+  {
+   "word": "不正",
+   "count": 13,
+   "category": "it"
+  },
+  {
+   "word": "中国",
+   "count": 10,
+   "category": "world"
+  },
+  {
+   "word": "Christmas",
+   "count": 23,
+   "category": "world"
+  },
+  {
+   "word": "ロシア",
+   "count": 11,
    "category": "world"
   },
   {
@@ -28,24 +43,29 @@
    "category": "it"
   },
   {
-   "word": "不正",
-   "count": 11,
+   "word": "アクセス",
+   "count": 10,
    "category": "it"
   },
   {
-   "word": "中国",
-   "count": 8,
+   "word": "US",
+   "count": 15,
    "category": "world"
   },
   {
-   "word": "アクセス",
-   "count": 9,
+   "word": "攻撃",
+   "count": 7,
    "category": "it"
   },
   {
-   "word": "強化",
-   "count": 6,
-   "category": "it"
+   "word": "ウクライナ",
+   "count": 7,
+   "category": "world"
+  },
+  {
+   "word": "ミサイル",
+   "count": 7,
+   "category": "world"
   },
   {
    "word": "億円",
@@ -53,27 +73,7 @@
    "category": "economy"
   },
   {
-   "word": "US",
-   "count": 11,
-   "category": "world"
-  },
-  {
-   "word": "ロシア",
-   "count": 8,
-   "category": "world"
-  },
-  {
-   "word": "ウクライナ",
-   "count": 6,
-   "category": "world"
-  },
-  {
-   "word": "ミサイル",
-   "count": 6,
-   "category": "world"
-  },
-  {
-   "word": "Meta",
+   "word": "強化",
    "count": 5,
    "category": "it"
   },
@@ -81,6 +81,11 @@
    "word": "上昇",
    "count": 5,
    "category": "economy"
+  },
+  {
+   "word": "発見",
+   "count": 5,
+   "category": "science"
   },
   {
    "word": "最大",
@@ -93,22 +98,387 @@
    "category": "it"
   },
   {
-   "word": "約30",
+   "word": "カメラ",
    "count": 6,
    "category": "it"
   },
   {
-   "word": "データセンター",
-   "count": 4,
-   "category": "it"
-  },
-  {
-   "word": "サイバー",
-   "count": 5,
+   "word": "約30",
+   "count": 6,
    "category": "it"
   }
  ],
  "articles": [
+  {
+   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+   "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "date": "2026-12-25T19:26:38+00:00",
+   "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+   "score": 0
+  },
+  {
+   "title": "Israeli strikes leave widespread destruction across Gaza",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "lang": "en",
+   "date": "2026-12-25T19:15:44+00:00",
+   "summary": "Israeli strikes leave widespread destruction across Gaza",
+   "score": 0
+  },
+  {
+   "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+   "link": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "lang": "en",
+   "date": "2026-12-25T19:12:43+00:00",
+   "summary": "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
+   "score": 0
+  },
+  {
+   "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "lang": "en",
+   "date": "2026-12-25T18:45:31+00:00",
+   "summary": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+   "score": 0
+  },
+  {
+   "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+   "link": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "lang": "en",
+   "date": "2026-12-25T18:23:08+00:00",
+   "summary": "Authorities had previously tightened controls for international media outlets",
+   "score": 0
+  },
+  {
+   "title": "How is Iran exporting oil despite the US naval blockade?",
+   "link": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "lang": "en",
+   "date": "2026-12-25T18:18:20+00:00",
+   "summary": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
+   "score": 0
+  },
+  {
+   "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
+   "link": "https://freenet.org/about/news/freenet-1-0/",
+   "source": "Hacker News",
+   "category": "it",
+   "lang": "en",
+   "date": "2026-12-25T18:01:56+00:00",
+   "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 140 # Comments: 28",
+   "score": 0
+  },
+  {
+   "title": "Stampede at Nigeria Christmas charity event kills 19",
+   "link": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "lang": "en",
+   "date": "2026-12-25T17:57:12+00:00",
+   "summary": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
+   "score": 0
+  },
+  {
+   "title": "Air attack kills two at Yemen fuel port",
+   "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "lang": "en",
+   "date": "2026-12-25T17:51:58+00:00",
+   "summary": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
+   "score": 0
+  },
+  {
+   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+   "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "date": "2026-12-25T17:30:13+00:00",
+   "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
+   "score": 0
+  },
+  {
+   "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+   "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "lang": "en",
+   "date": "2026-12-25T16:09:27+00:00",
+   "summary": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
+   "score": 0
+  },
+  {
+   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+   "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "date": "2026-12-25T16:09:00+00:00",
+   "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+   "score": 0
+  },
+  {
+   "title": "ウクライナを支援するフィンランドに「無人飛行物体」、ロシアの巡航ミサイルか…空軍が撃墜",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aSVQtMmtvTXBkVW4wa3pkcWVwWFpiZmtRSmJwc0VVSmJsbEVMMHVZd29kVjRYNHhoWUpGUGN5TmxGTmR5RHN1SkdVelgwdHllZmhKekZ3RWFOSjRfb0w0R0tB?oc=5",
+   "source": "読売新聞",
+   "category": "world",
+   "lang": "ja",
+   "date": "2026-12-25T15:53:00+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "男女入り乱れての大乱闘…インドの繁華街、深夜のバー前で繰り広げられた騒然とする光景",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53aEVfYTF2Y2dRZ25CNElPU3pNQmlsTVZOcGNzNTB5R3ItYkV4UUt6dEcxaTBaUmJpN2xEeGJqM2hIQlJLYVJWZFdTSzZuT0RVRXB6NG9USHFVSExVbTVF?oc=5",
+   "source": "ニューズウィーク日本版",
+   "category": "economy",
+   "lang": "ja",
+   "date": "2026-12-25T15:52:24+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "Inference Cooperative is AI under users' control",
+   "link": "https://docs.inference.coop/",
+   "source": "Hacker News",
+   "category": "it",
+   "lang": "en",
+   "date": "2026-12-25T15:49:54+00:00",
+   "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 172 # Comments: 67",
+   "score": 0
+  },
+  {
+   "title": "大手企業 冬ボーナス過去最高 平均104万9991円（FNNプライムオンライン（フジテレビ系））",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50ekF6Z1p5ZzIyQ1pyVk5hbjRSNmMwTkM5S3dGWDNUeW5iYVJUSnVMM1lXNExPZjllWGdhRm5OZEUtRHJQS21jODVJT2N2WC1ZVHRtdzlhT1JqYkxJaHdpWWl3UFViZWozT0JvM3FsX1M2TklwQXc4V2hXQURNNEE?oc=5",
+   "source": "Yahoo!ニュース",
+   "category": "economy",
+   "lang": "ja",
+   "date": "2026-12-25T15:47:08+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "ロシア 2027年の徴兵人数を約1割増の28万6000人に プーチン大統領が大統領令に署名",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DTVZpV0xwbDJpZ0dDM0stVXNtZ3pnTlFHeTRzQjY4Y3JBQ1lsQ2tuVGI3RmNEbkxicjR5R2k2ZGZxZTdMS0NfakhFZFlVWTBKRlFlQzhHbVZyS0JXMnlVMUEyWEFtTzhfZlljb0FoZ1pFVHVfNzhkRDBsUEJ5TmM?oc=5",
+   "source": "Yahoo!ニュース",
+   "category": "world",
+   "lang": "ja",
+   "date": "2026-12-25T15:46:52+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "【速報】ゆうちょ銀、不正アクセスで顧客情報漏えい",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KS0FUeHpNdXpYb1BGTHFUcmpyZjFBcXgzcUNIeWZLcDdGdDZDZWdSOHdfMGxLUnJDdHNKcTJFbnR4bjdUTDJqUE4zYw?oc=5",
+   "source": "47NEWS",
+   "category": "economy",
+   "lang": "ja",
+   "date": "2026-12-25T15:36:55+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "当時１９歳でスカウトマンが“発掘”『国民的モデル』の【美しすぎる現在】に「透明感がさらに増してる」絶賛",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SSGpCYW5QRFR2X3lTM2xEdFhYclpXWDRvOFp5RC1QMmZZQzNCMGdWQ3dpZWs0UFpmQV9XVGlobVFpaHNSc2V4ZjBCTS1nSVU?oc=5",
+   "source": "TRILL",
+   "category": "science",
+   "lang": "ja",
+   "date": "2026-12-25T15:35:00+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "link": "https://news.ycombinator.com/item?id=51050528",
+   "source": "Hacker News",
+   "category": "it",
+   "lang": "en",
+   "date": "2026-12-25T15:34:21+00:00",
+   "summary": "Just read through Anthropic’s privacy policyhttps://www.anthropic.com/legal/privacySection 10 says about my inputs and outputs: To improve the Services and cond",
+   "score": 0
+  },
+  {
+   "title": "Europe’s far right says it is saving Christmas; but from whom?",
+   "link": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "lang": "en",
+   "date": "2026-12-25T15:11:51+00:00",
+   "summary": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
+   "score": 0
+  },
+  {
+   "title": "Finland says it likely shot down an armed Russian cruise missile",
+   "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "lang": "en",
+   "date": "2026-12-25T15:10:00+00:00",
+   "summary": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
+   "score": 0
+  },
+  {
+   "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+   "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "lang": "en",
+   "date": "2026-12-25T15:02:20+00:00",
+   "summary": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+   "score": 0
+  },
+  {
+   "title": "Found a backdoor on my NixOS laptop",
+   "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+   "source": "Hacker News",
+   "category": "it",
+   "lang": "en",
+   "date": "2026-12-25T14:59:10+00:00",
+   "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.co",
+   "score": 0
+  },
+  {
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "date": "2026-12-25T14:55:53+00:00",
+   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+   "score": 0
+  },
+  {
+   "title": "｢今はすべて中国人のものになりました｣…中国移民を歓迎したイタリアの街に取り残された80歳女性の嘆き",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzNVcxU0l3RU5UOHpaTTMtVFBxeWJVb0RTN29kbGQ3anZ0bmtBRDVRMUJvbWxES1d6ZDlUdVhpWnFEbEtWOG9valZqb2l4Tmo5c1dsNWRCaVFjb0JIQ3YwajEwZHp2TXBwZVdqenhyLXJ5LVp2aWd0ZFVKaF9ZRG8?oc=5",
+   "source": "Yahoo!ニュース",
+   "category": "world",
+   "lang": "ja",
+   "date": "2026-12-25T14:35:32+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+   "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "lang": "en",
+   "date": "2026-12-25T14:29:32+00:00",
+   "summary": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
+   "score": 0
+  },
+  {
+   "title": "China launches remote-sensing satellites",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "lang": "en",
+   "date": "2026-12-25T14:28:11+00:00",
+   "summary": "China launches remote-sensing satellites",
+   "score": 0
+  },
+  {
+   "title": "Coinbase Hack – $80M+ Stolen",
+   "link": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+   "source": "Hacker News",
+   "category": "it",
+   "lang": "en",
+   "date": "2026-12-25T14:24:43+00:00",
+   "summary": "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 213 # Comments: 49",
+   "score": 0
+  },
+  {
+   "title": "一般的な光学ドライブでCDや片面一層のDVD・Blu-rayの記録面に目に見える画像を焼き付けられる「Disc Image Studio」",
+   "link": "https://gigazine.net/news/20261225-disc-image-studio/",
+   "source": "はてブ テクノロジー",
+   "category": "it",
+   "lang": "ja",
+   "date": "2026-12-25T14:19:15+00:00",
+   "summary": "光ディスクの盤面にイラストや文字を焼き付けるには、かつて専用ドライブや専用メディアが必要でした。そこでレーザーで信号を刻む物理層規格に沿って書き込み用データを生成し、一般的な光学ドライブと通常のCDや片面一層のDVD・Blu-rayだけで記録面に目に見える画像を描き出せるほか、通常のデータ保存との両立や実験...",
+   "score": 14
+  },
+  {
+   "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "lang": "en",
+   "date": "2026-12-25T14:15:09+00:00",
+   "summary": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
+   "score": 0
+  },
+  {
+   "title": "宇宙最初の世代の星が輝いていた？ 約134億年前の銀河「Hebe」で有力な証拠を発見か（sorae 宇宙へのポータルサイト）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mZzJfX0p6NFZjOG5pcU5Kck9kR196b0pMdjFtWlhsZFVIQU5qQW1Ma201UGZiWWEteUJGdUVkWU1HcmZGby1FZUNQcEVVWEExYWNrcmVrMnF2ZF9UZ09GZkpHR2FIYk5GNVVNNlJRVEQ5bjNSd2tGQ281TFdEaDA?oc=5",
+   "source": "Yahoo!ニュース",
+   "category": "science",
+   "lang": "ja",
+   "date": "2026-12-25T14:14:37+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "China warns of global economic chaos over US chip law",
+   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "date": "2026-12-25T14:01:20+00:00",
+   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "score": 0
+  },
+  {
+   "title": "ノーベル化学賞・硤合憲三さんが語る授賞式の舞台裏 新研究センター設立へ 科研費大幅増額に寄せる期待",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HSTM1cTkxVTZCMVd2Q042Skpab0xLLWhzdVlrYy1aODlqZjZ1N3hIYzRTWkRSZVRvbWdXVlJPNWR6dHlQbU9yZjRYVmM2TE5CVVBGZ3NrdVFrcTB5WGt2M1duZFVhUGF4MWVCcGlmQ3RaSmZiTFlmcnlxZ0ttUG8?oc=5",
+   "source": "Yahoo!ニュース",
+   "category": "science",
+   "lang": "ja",
+   "date": "2026-12-25T13:49:19+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "過去最大１５１兆円の予算案、高市首相「良質な雇用と賃金を増やす」…「積極財政」路線を色濃く反映（読売新聞オンライン）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaMnhHLTdhaVg1T2owbzRxWldfSUVJVkhiYTE3NjRaYzlRTmFNallYTlZHTXBodG90OXkxc1RTSjE2WDZTcEVac2FLZDluY2hrTVRZaVpSaGxvaXNGNXhOTU93QVV5Uk5MZllSWlI5TF9UMkZ5b3I5a2RYUHZfVjA?oc=5",
+   "source": "Yahoo!ニュース",
+   "category": "economy",
+   "lang": "ja",
+   "date": "2026-12-25T13:42:38+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "The Grug Brained Developer (2022)",
+   "link": "https://grugbrain.dev/",
+   "source": "Hacker News",
+   "category": "it",
+   "lang": "en",
+   "date": "2026-12-25T13:35:44+00:00",
+   "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 471 # Comments: 162",
+   "score": 0
+  },
+  {
+   "title": "Xマス停戦 露とウ互いに違反主張",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wQXFjS2V3NllJVUtwZHBPNmtUVndxRzJQc2w4U2NMS2tnV0l2QzNhRkxsWkZNcmphVktyTWNKVExrZEg1OGVKYlVaNVd6RHFi?oc=5",
+   "source": "Yahoo!ニュース",
+   "category": "world",
+   "lang": "ja",
+   "date": "2026-12-25T13:35:22+00:00",
+   "summary": "",
+   "score": 0
+  },
   {
    "title": "Russia says ceasefire holding as both sides report thousands of violations",
    "link": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
@@ -140,13 +510,33 @@
    "score": 0
   },
   {
+   "title": "France suspends online fine payments after ANSSI confirms compromise",
+   "link": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+   "source": "Hacker News",
+   "category": "it",
+   "lang": "en",
+   "date": "2026-12-25T12:52:34+00:00",
+   "summary": "Article URL: https://hol.org/blog/france-antai-amendes-fine-payment-suspended Comments URL: https://news.ycombinator.com/item?id=51048999 Points: 130 # Comments",
+   "score": 0
+  },
+  {
+   "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+   "link": "https://news.ycombinator.com/item?id=51048950",
+   "source": "Hacker News",
+   "category": "it",
+   "lang": "en",
+   "date": "2026-12-25T12:47:03+00:00",
+   "summary": "I have several hobby projects dating back few years ago in 2012. I didn't log in for few years I would say that's my fault but today, to my surprise, all my rep",
+   "score": 0
+  },
+  {
    "title": "Opus disagreed with my decisions changed my project and lied about it",
    "link": "https://twitter.com/ky__zo/status/2136193907243286847",
    "source": "Hacker News",
    "category": "it",
    "lang": "en",
    "date": "2026-12-25T12:45:18+00:00",
-   "summary": "Article URL: https://twitter.com/ky__zo/status/2136193907243286847 Comments URL: https://news.ycombinator.com/item?id=51048937 Points: 118 # Comments: 35",
+   "summary": "Article URL: https://twitter.com/ky__zo/status/2136193907243286847 Comments URL: https://news.ycombinator.com/item?id=51048937 Points: 714 # Comments: 295",
    "score": 0
   },
   {
@@ -170,6 +560,26 @@
    "score": 0
   },
   {
+   "title": "トヨタ\"GR GT\"より大きい新型「\"2ドア\"スポーツカー」国内初公開！ 超パワフルなV12搭載のランボルギーニ「レヴエルトSV」ブリヂストンがTASで展示",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDcmc2Uk5DNF9QWTBIbFRiMHpDSDdwR3lvdW9fZ0F2YzM3ZHh5MDJER2lzMEh1Zm1zVXYyTWtKVC1sWjNXZFUtOTVRUQ?oc=5",
+   "source": "くるまのニュース",
+   "category": "economy",
+   "lang": "ja",
+   "date": "2026-12-25T12:10:00+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "バルミューダ 北米での販売休止へ",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qVXNObnkyUnVROHJoRHduREpXNnBBSllJbzJPeGlNNlpQemZvLThYakFTQkRZVTY3UDhHUTF3ODJEbFRvQUQzWlc1dWNnUWd1?oc=5",
+   "source": "Yahoo!ニュース",
+   "category": "economy",
+   "lang": "ja",
+   "date": "2026-12-25T12:06:06+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
    "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
    "link": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
    "source": "Al Jazeera",
@@ -187,7 +597,7 @@
    "lang": "ja",
    "date": "2026-12-25T12:05:31+00:00",
    "summary": "FacebookやInstagramには詐欺の広告が見られ、中には著名人になりすました悪質なものも流通しています。ただ、実業家の前澤友作氏などが訴訟を起こしているものの、「詐欺広告の流通を許した」という点でMetaが法律に違反したと認められた例はほとんどありません。詐欺広告訴訟でMetaに勝てる見込みはあるのか、訴訟が",
-   "score": 8
+   "score": 21
   },
   {
    "title": "Sudan accuses RSF of launching attacks from Ethiopia",
@@ -198,6 +608,26 @@
    "date": "2026-12-25T12:05:27+00:00",
    "summary": "Sudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif",
    "score": 0
+  },
+  {
+   "title": "「あり得ない…」 同業者も驚く麻生コンクリート不正の中間報告",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBya3dsWUpNejVyMElKYmxnTHRSZlQxazBUWnAyZGZiVVpmLU1uS195VU1OVTB6em9xeVRnSXcwUHZkLXpKcU9RZC1MbDlYelFwazFHRUdFTnJPRVU2ZlBDd0tSbDBfYTJq?oc=5",
+   "source": "毎日新聞",
+   "category": "economy",
+   "lang": "ja",
+   "date": "2026-12-25T12:00:55+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "6年かけて学んだ「コンテンツづくりの常識」がまったく通用しなくなった話｜とよふく／編集者",
+   "link": "https://note.com/min10green/n/nb10d9584369b",
+   "source": "はてブ テクノロジー",
+   "category": "it",
+   "lang": "ja",
+   "date": "2026-12-25T12:00:39+00:00",
+   "summary": "AIも出てきたし、なにがウケるかもわかんないし、編集者としてのキャリアもここまでだ。もういっそ辞めてしまおうか……。 わたしは約6年間、経営者さんのことばを編集してnoteやXでの発信をお手伝いする仕事をしてきたのですが、正直この1年は、ほとんどこんな気分でした。 いままで読まれていたはずのコンテンツが伸びな...",
+   "score": 29
   },
   {
    "title": "OpenTypeの字形置換や位置調整を応用したフォントが相次いで登場 ——AIっぽい表現やスペルミスに下線、Markdownを整形、英単語を猫の鳴き声に。個人情報を画面上でマスクするものや、Luaのコードを実行するものも",
@@ -240,7 +670,7 @@
    "score": 0
   },
   {
-   "title": "★本日の【サプライズ決算】速報 (12月25日) （訂正）",
+   "title": "★本日の【サプライズ決算】速報 (12月25日)",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxMHVTamdONHFrRkIzbjBnWmlsNERkN3k5OWFQZTJUa2VFM01rUUFuUEltUmRicjJ6THpTTlU0UEwxRlAwNWlCbEZuLXVwYnhpdFBzd09rM19fVk5qYkt5SQ?oc=5",
    "source": "株探",
    "category": "economy",
@@ -300,6 +730,16 @@
    "score": 0
   },
   {
+   "title": "KFC Japan breach exposes up to 17.45M app accounts",
+   "link": "https://japan.kfc.co.jp/news_release/8208",
+   "source": "Hacker News",
+   "category": "it",
+   "lang": "en",
+   "date": "2026-12-25T11:12:12+00:00",
+   "summary": "Article URL: https://japan.kfc.co.jp/news_release/8208 Comments URL: https://news.ycombinator.com/item?id=51048325 Points: 206 # Comments: 131",
+   "score": 0
+  },
+  {
    "title": "東京ガスグループ会社 約65万件の個人情報漏えいの可能性",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xbXNndWFaeGhzRkx6ZGtTdURTR3hNOTJRRVE4UVloWW5YM0hTdi0wdHI1OENWMEkyNGRCbHk1WnNRWnlwZU5HYk9WOTFRZ0ZOY2pQQVhPUHluRnBFWVdz?oc=5",
    "source": "NHKニュース",
@@ -328,6 +768,16 @@
    "date": "2026-12-25T10:48:41+00:00",
    "summary": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
    "score": 0
+  },
+  {
+   "title": "無料日本語IME「Exner日本語入力」がリリース、AIが直前の入力から文脈に沿った漢字を提案／かな漢字変換専用の自作AIモデルがCPUで高速動作、Windows/macOS/Linuxに対応",
+   "link": "https://forest.watch.impress.co.jp/docs/news/2168153.html",
+   "source": "はてブ テクノロジー",
+   "category": "it",
+   "lang": "ja",
+   "date": "2026-12-25T10:38:44+00:00",
+   "summary": "",
+   "score": 44
   },
   {
    "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
@@ -364,6 +814,36 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXQ1RuWFc0NktDaGUyWmE0RXZ2eGtyMm9vc0MyeE81NENJRm55UmNJSHBiWW9YcmQ3TTN1VzhWMC1CeFV0M1BUMkxDdjhxc1RnSkdWVDh5NzJvQjZPZXdwWkxubXA2ZlhkbS1oVEVROUw4VkNBTDh3VmpYbTc3a00?oc=5",
    "source": "Yahoo!ニュース",
    "category": "world",
+   "lang": "ja",
+   "date": "2026-12-25T10:30:00+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "アポロ8号、中国の核実験目撃か 1968年の地球写真、AIで発見 [AIの時代]",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14WXo3SFUzOGtHdmhxa3IzMXVSWVBrbktDNnlBUHIwS2lDU2F4Q0RoLWplT2RwNXJfZmtJN3g4NlRPS2J0N2dIQmZwTFdIdGVQcXNmOE42dFJuc1Y3QVd2bWw0ZGEyMFk?oc=5",
+   "source": "朝日新聞",
+   "category": "world",
+   "lang": "ja",
+   "date": "2026-12-25T10:30:00+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "【まとめてわかる】日産がトヨタと提携? ホンダとも協議、背景は",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wUGdlOGdnTlYzQmJKM0NLQmQ5UHcxS1lNMWFhTGo2dGlDeXhQX2p6aUozSm83Si1MaUZfSkN5RjlaOHllMjdhVGpuWGhvYnlDbEFZN3d2MWxoZ0I4NVdfNEFaWThCY00?oc=5",
+   "source": "朝日新聞",
+   "category": "economy",
+   "lang": "ja",
+   "date": "2026-12-25T10:30:00+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "川崎の片平川で水噴出、リニア工事が原因と判明 ＪＲ東海が住民説明会へ",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBldjNrcmhRdmtBVW1iZVd5dUIzRnRqUHZmTm5YeVdLWkREeG05OWJPclhmdkw1SnRrd051eUFQTjJsQUJtcFFzeUE0Mm9FMWhPSUJmSGxwU3I0WmVNeEZuQkZ3cVdWT1k?oc=5",
+   "source": "カナロコ",
+   "category": "economy",
    "lang": "ja",
    "date": "2026-12-25T10:30:00+00:00",
    "summary": "",
@@ -420,6 +900,16 @@
    "score": 0
   },
   {
+   "title": "Gemini 4 NeonとClaude Opus 5.5はAIコーディングベンチマークで同程度のスコアを記録しているのになぜ多くのユーザーは「Gemini 4 Neonの方が使いやすい」と感じるのか？",
+   "link": "https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/",
+   "source": "はてブ テクノロジー",
+   "category": "it",
+   "lang": "ja",
+   "date": "2026-12-25T10:00:44+00:00",
+   "summary": "GoogleのGemini 4 NeonとAnthropicのClaude Opus 5.5はプログラミング能力を測定するベンチマークで同程度のスコアを記録しています。しかし、「多くのユーザーが『Gemini 4 Neonの方が使い心地が良い』と報告している」とのことで、AIソフトウェアエンジニアリングプラットフォーム",
+   "score": 15
+  },
+  {
    "title": "iPhoneなのに4人に1人がChromeを選択 公取委の調査で見えたブラウザー事情（アスキー）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaSzZwVDNUSjhUSHlsYThoMlMtNy1NM0VzU1FwbkNxcGFxTEstVnRKcmp2X2VwdnV4eWpWTmY3eHpzSWJ3NHpEbHAycERKaG1lRURxX0J6SmpDVUNVTjVSQmVKMjhYSGJ3TGx2Z0M4dmVhT1BOUzdJVnZTcWhtcTA?oc=5",
    "source": "Yahoo!ニュース",
@@ -467,7 +957,7 @@
    "lang": "ja",
    "date": "2026-12-25T09:45:25+00:00",
    "summary": "問い合わせ先 問い合わせ先：総務省 関東総合通信局 問い合わせ方法：公式サイトの相談フォーム 回答日：2026年12月11日 質問内容と回答 以下は、実際に問い合わせた質問と、それに対する回答です。 回答部分は、いただいた文面をそのまま掲載しています。 1. 完全無料・非営利の場合、届出は必要か 質問 広告や有料機能.",
-   "score": 17
+   "score": 49
   },
   {
    "title": "中国でＸマスツリー撤去相次ぐ 香港メディアが報道：時事ドットコム",
@@ -476,6 +966,16 @@
    "category": "world",
    "lang": "ja",
    "date": "2026-12-25T09:36:00+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "極寒の町から電気も暖房も水も消えた ロシア北極圏1万9000人の窮状",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HOFZQQnZ4VTc0NmhkVVRZOXFZTF9hdjhHTWhVYW43R0hidW8yd0tDQUg5VHBDSXFuUk4tMkJoR3VZUldwcTlXT3lYNUVoTktvbGNz?oc=5",
+   "source": "クーリエ・ジャポン",
+   "category": "world",
+   "lang": "ja",
+   "date": "2026-12-25T09:30:46+00:00",
    "summary": "",
    "score": 0
   },
@@ -496,6 +996,26 @@
    "category": "science",
    "lang": "ja",
    "date": "2026-12-25T09:27:07+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "復旧や対策の後に再び攻撃にあったインシデント事例についてまとめてみた - piyolog",
+   "link": "https://piyolog.hatenadiary.jp/entry/2026/12/25/173726",
+   "source": "はてブ テクノロジー",
+   "category": "it",
+   "lang": "ja",
+   "date": "2026-12-25T09:24:18+00:00",
+   "summary": "2026年9月以降、不正アクセスを受けた組織が復旧や対策の後、あるいは対応の途中で改めて被害を公表する事例が相次いでいます。ここでは関連する情報をまとめます。 対策後や対応中にも被害を公表した組織 対象は2026年9月以降に公表された事案で、復旧や対策の後、または対応の途中で改めて不正アクセスが起きたか検知...",
+   "score": 11
+  },
+  {
+   "title": "夫「失敗した…」帰省前に防犯カメラを付けた30代夫婦→1週間後、ポストに届いていた“1通の手紙”に絶句【一級建築士は見た】",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qZnI0TEloUGppcGd4M0dDT0tGS2daN2xrRVI1MjRwdFZ2Q2VRelhZSVlYWkt6djNzYXhMT0owRHhlVFlGTWJhZGlvN1gtS00?oc=5",
+   "source": "TRILL",
+   "category": "it",
+   "lang": "ja",
+   "date": "2026-12-25T09:20:00+00:00",
    "summary": "",
    "score": 0
   },
@@ -567,7 +1087,7 @@
    "lang": "ja",
    "date": "2026-12-25T08:58:27+00:00",
    "summary": "平素より「楽天ウォレット」をご利用いただき、誠にありがとうございます。 当社では、昨今の暗号資産取引をめぐるセキュリティ環境の急激な変化を鑑み、お客様の大切な資産を不正アクセス等のリスクから守るため、認証基盤を「パスキー認証」へ完全移行することといたしました。 つきましては、誠に恐れ入りますが、以...",
-   "score": 104
+   "score": 166
   },
   {
    "title": "クリミア橋、乗用車通行を一部再開 ウクライナの攻撃で損傷",
@@ -597,7 +1117,7 @@
    "lang": "ja",
    "date": "2026-12-25T08:53:42+00:00",
    "summary": "株式会社ディーエイチシー翻訳・通訳事業の事業承継に関するお知らせ — 翻訳業界における老舗企業としてのクオリティと信頼を承継 — 2026年12月25日付をもちまして、株式会社ホンヤク出版社（以下「当社」）は、株式会社ディーエイチシー（以下「DHC社」）の翻訳・通訳事業を、事業譲渡の形で承継いたしましたので、ここ...",
-   "score": 39
+   "score": 59
   },
   {
    "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
@@ -627,6 +1147,26 @@
    "lang": "en",
    "date": "2026-12-25T08:46:24+00:00",
    "summary": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.",
+   "score": 0
+  },
+  {
+   "title": "福井市プレミアム商品券の追加販売方法を決定 受付期間、購入可能セット数は",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBra3c2ZVZoczJBcGo0elVIcFR5N1U2MFRDZmV4NHlxdFNVNldsNXRxRFN3dEhJZ0J4amlIWjRlSk05aU94ajZPR2kwQjd4WERJdnJBMXZHYTRJR3FoVHc?oc=5",
+   "source": "福井新聞社",
+   "category": "economy",
+   "lang": "ja",
+   "date": "2026-12-25T08:45:00+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "あの伝説の携帯が復活！ 【au】『INFOBAR ZERO』12/25発売。あえてSNSやネット閲覧に対応しない携帯電話",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qZG1aY19XeWF2Uy1SMnNUZl91X0t4bXpScXVjQzE2NXRjTVlPREwzR2cxaGhYdEdVeEdTSzd0V1N6dlNlLUFyN1JPeDM5aHlXajJvbUxyeWVpUnZjZ3UxRl9MRQ?oc=5",
+   "source": "朝日新聞",
+   "category": "economy",
+   "lang": "ja",
+   "date": "2026-12-25T08:33:55+00:00",
+   "summary": "",
    "score": 0
   },
   {
@@ -667,7 +1207,7 @@
    "lang": "ja",
    "date": "2026-12-25T08:26:12+00:00",
    "summary": "『スーパーマリオブラザーズ』にて、AIを活用した研究の末、従来の最速クリアタイムを大幅に上回る“1分切り”のTAS（Tool-Assisted Speedrun）が登場。実機でも再現可能であることが検証されており、今後のRTAへの影響も含めて注目を集めている。 1985年にファミリーコンピュータ向けに発売された『スーパ",
-   "score": 6
+   "score": 45
   },
   {
    "title": "【2027年のFX予想】米ドル/円の想定レンジは142円～163円！ 米ドル全面高は終焉へ、クロス円でも円高基調が続くとみる",
@@ -676,6 +1216,26 @@
    "category": "economy",
    "lang": "ja",
    "date": "2026-12-25T08:25:00+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "1月使用分の電気料金 大手10社すべてで値下がり",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QN2pKSjNFMG1mcWJBT19RdHI1RXJFOE11RHBmWjY5RmcwUjhNQ1ZxVTRUeTNsUkJSSjVvT1FIV2dqbUFMQXF2eG5yRjJoN1Rrb24wX1R0SWE5NXpQRkZv?oc=5",
+   "source": "NHKニュース",
+   "category": "economy",
+   "lang": "ja",
+   "date": "2026-12-25T08:21:58+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "【速報】麻生グループ商社で従業員が3億円着服か",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kbTFIR3VpWVlqSTVRUGVFc3dBLV9RNjlVZU1jY1dMT2c1QW5aNWlFZFFycmtoZktjelBxWmVuVFdBRVV5Mk00bVVJMA?oc=5",
+   "source": "47NEWS",
+   "category": "economy",
+   "lang": "ja",
+   "date": "2026-12-25T08:19:25+00:00",
    "summary": "",
    "score": 0
   },
@@ -700,10 +1260,10 @@
    "score": 0
   },
   {
-   "title": "｢今はすべて中国人のものになりました｣…中国移民を歓迎したイタリアの街に取り残された80歳女性の嘆き",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLTZTY2p2WnBjdXo4X2lsX3VkUFdxa3lpbE9fRFNaazRpaEgtblpvOEppaFFwWm1QNjFCbmlhbTFjdjlVMjJ6Y1dkd1NtTlRNbkVTcFR5MktJeFpNcXhqTG1YM0lFb2xSV0c3MWk3RWttcUE1UXVoak1DOWlZX0duSzVSRjBrRGwxMkVab1BXYVUzR0tJU1BBSkNkR0hEb3JDRWtJbGJadkQ1VTB3?oc=5",
-   "source": "PRESIDENT Online（プレジデントオンライン）",
-   "category": "world",
+   "title": "1位配当利回り4.99％「アナリストが向こう3年増益増配予想の高配当株ベスト30」【NISA応援】",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LRjh3UEctTjRvNnJISXhkQkkyeHpaMlcydzNrQ0lFOUxyWW03TGdiOVlUR3d1My0yY3MwRzIybThic1oyYkVCb1VjdUhFOHo5Uno5ZE5xdDdyZw?oc=5",
+   "source": "AERA DIGITAL",
+   "category": "economy",
    "lang": "ja",
    "date": "2026-12-25T08:00:00+00:00",
    "summary": "",
@@ -720,7 +1280,7 @@
    "score": 0
   },
   {
-   "title": "【速報】アークランズ（三条市）とジョイフル本田、経営統合で最終合意 2027年6月21日に",
+   "title": "アークランズ（三条市）とジョイフル本田、経営統合で最終合意 2027年6月21日に ※記事更新しました",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TdHl1SGZHMFNmQl9LdXpJeFBQVGVYMTZVcWNlQTZsc2VST2g4cThuSHNFZjZ3NTg0eEFWTlFCWXBsOG9PNS00ZHMwaF9WV2dpbzR4SFo4UFpnbnJHS1E?oc=5",
    "source": "新潟日報",
    "category": "economy",
@@ -747,7 +1307,7 @@
    "lang": "ja",
    "date": "2026-12-25T07:50:50+00:00",
    "summary": "",
-   "score": 10
+   "score": 14
   },
   {
    "title": "Japan boosts five-year spending on US troops to record $10.25bn",
@@ -757,6 +1317,16 @@
    "lang": "en",
    "date": "2026-12-25T07:47:58+00:00",
    "summary": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.",
+   "score": 0
+  },
+  {
+   "title": "CI/CD をコツコツ改善したら、半分の時間になった",
+   "link": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
+   "source": "Zenn",
+   "category": "it",
+   "lang": "ja",
+   "date": "2026-12-25T07:41:16+00:00",
+   "summary": "MyVision で EM をしている@_necocoaです。日々ゴリゴリ開発しています。 今月のテーマはサブプロジェクトをいかに片手間に AI でやらせておくかでした。 ちょうど CI/CD のフラストレーションがたまってきたので、それらを改善した成果発表です！ システム構成の全体像はこちら。 最近は Claude ",
    "score": 0
   },
   {
@@ -800,6 +1370,16 @@
    "score": 0
   },
   {
+   "title": "松のや「厚切り角煮かつ定食」発売、コンセプトは“ほろっほろのご褒美”",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96SnMtZjJGU2M5SnFIMWFraDZtYmdJLU1PSWpzWUprQUJmYTFjak5EQi1ZSzkxSnFaSUJvLUNKdUhmTVBFeE9YTXhSUVRLX2l5dGw5LQ?oc=5",
+   "source": "食品産業新聞社ニュースWEB",
+   "category": "economy",
+   "lang": "ja",
+   "date": "2026-12-25T07:25:59+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
    "title": "千葉・松戸市が総合案内用の「AI市長」実証へ 市役所庁舎移転に向け案内円滑化",
    "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004411/",
    "source": "ITmedia NEWS",
@@ -816,6 +1396,36 @@
    "category": "economy",
    "lang": "ja",
    "date": "2026-12-25T07:17:00+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "AGENTS.md 肥大化を防ぐ: Google Antigravity × Google Cloud で組むチーム向け自己改善設計",
+   "link": "https://zenn.dev/google_cloud_jp/articles/antigravity-rsi-3tier-memory-gc",
+   "source": "はてブ テクノロジー",
+   "category": "it",
+   "lang": "ja",
+   "date": "2026-12-25T07:14:12+00:00",
+   "summary": "この記事は Google Cloud Japan Advent Calendar 2026 の 24 日目の記事です。昨日は Issei Nakamura さんの「Google Cloud の FDE について紹介」でした。 こんにちは、Google Cloud で Forward Deployed AI Engine",
+   "score": 12
+  },
+  {
+   "title": "株価指数先物・オプション大引け 先物反落 コール売られる",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQdjdRQmtHQnFZSmxQbGpCVDAySlBzNGtQdWREUXFYM3MxUDRFYUFBOURHZ3dkQVV3eU0xVDVxdFZNVDllVUFNQmxfX1lmd3JPanFMaWNwYjgtcXhCSzBrZ3hwbWFYRFhxMHRPSw?oc=5",
+   "source": "日本経済新聞",
+   "category": "economy",
+   "lang": "ja",
+   "date": "2026-12-25T07:12:04+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "空港で旅客機が2回バウンド、主翼は地面に接触寸前 一部始終が映像に なぜSNSではパイロットへの称賛が相次ぐ？",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBoUndHSmNWa0NHYV93LUJuTlZSQm5KX2YzR09ycTB0TmVzdHZtZm5rRnNvVlg3WHM2b2xKRjk4VmJhS1FSVXhyMVB3?oc=5",
+   "source": "乗りものニュース",
+   "category": "world",
+   "lang": "ja",
+   "date": "2026-12-25T07:12:00+00:00",
    "summary": "",
    "score": 0
   },
@@ -860,6 +1470,16 @@
    "score": 0
   },
   {
+   "title": "GDPは4.5倍でも習近平氏は日本を無視できない…｢トランプ大統領との友好ムード｣演出に勤しむ中国の思惑 (5ページ目)",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92dTI0QWpwU3BKMVhlbVNrby1rWGhGc2lJQUhSdW5OdVNNU0t2RGJyLUNiTGdtRThYNmxQRUdjQTFFMnFscmx1ck1takFpR01QRUNVTW5Ec0M?oc=5",
+   "source": "PRESIDENT Online（プレジデントオンライン）",
+   "category": "world",
+   "lang": "ja",
+   "date": "2026-12-25T07:00:00+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
    "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
    "link": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
    "source": "Al Jazeera",
@@ -878,6 +1498,16 @@
    "date": "2026-12-25T06:49:37+00:00",
    "summary": "東京科学大学情報理工学院の岡崎研究室と横田研究室、国立研究開発法人産業技術総合研究所(産総研：AIST)の研究チームが、日本語能力と思考力を強化した推論型大規模言語モデル「GPT-OSS Swallow v0.2」を2026年12月24日にリリースしました。 GPT-OSS Swallow — Swallow LLM ",
    "score": 13
+  },
+  {
+   "title": "【年末年始の日本株展望】新年上昇スタート、米議会発足であく抜けも",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WNFVvTmZaSzB2YWtwekxteXRTMUpSb2Y4YnBLOG5EN0RLTldJckFjUUNYbUpTTzhQSGZfQnMxaXd0eWJ2bXk0blhtamwzLUxJX3I3QW5acWRfSmRhUVBBZEF6TWY4LXRiVGczelFWZGtYY3JMTmZj?oc=5",
+   "source": "Bloomberg.com",
+   "category": "economy",
+   "lang": "ja",
+   "date": "2026-12-25T06:48:00+00:00",
+   "summary": "",
+   "score": 0
   },
   {
    "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
@@ -937,7 +1567,7 @@
    "lang": "ja",
    "date": "2026-12-25T06:30:30+00:00",
    "summary": "OpenAIの創業者でCEOのサム・アルトマン氏を描く映画『Artificial』が、2026年12月25日からニューヨークやロサンゼルスで限定公開され、2027年1月8日から一般公開されます。配給はAmazonの映画制作・配給部門であるAmazon MGMスタジオが行う予定でしたが撤退しNeonが担当しています。なぜ",
-   "score": 6
+   "score": 9
   },
   {
    "title": "アップルの次期iPhone 18は外観を大幅変更、カメラの出っ張りがなくなる可能性",
@@ -953,6 +1583,16 @@
    "title": "フリーランス１３７人に法定期日までに報酬支払わず、「ポプラ社」に再発防止求める勧告…１８８日後に支払ったケースも",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ma3lqTElMNUtES1NFcllvd0l6M2tGTFBoX290NHo0ZGtFbmg3cms5c0RYdS1OaGxyZWRIOG9OOG1oWTZwSUxXVEJDckhwdHVJNjlncXJHcExQYl9NbU1XN2l4Tlp4amJjTDFKVmpnekgzZw?oc=5",
    "source": "読売新聞",
+   "category": "economy",
+   "lang": "ja",
+   "date": "2026-12-25T06:30:00+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "「クリスマスケーキを用意できない」が7割超 炊き出しにも長蛇の列 生活困窮者に厳しい年の瀬が到来〈12月厳選スペシャル〉",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52YzNWZzY1UVlnZmFJWk1Ed3N5RW1rNzN3VmdOSFRULUlwLUV1aTh5RGhPM3RYemFPWHg2UzM5VldYeUFid0JTRnlVZFlQQ01LSkVwWWJjUXZPZw?oc=5",
+   "source": "AERA DIGITAL",
    "category": "economy",
    "lang": "ja",
    "date": "2026-12-25T06:30:00+00:00",
@@ -977,7 +1617,7 @@
    "lang": "ja",
    "date": "2026-12-25T06:03:09+00:00",
    "summary": "こんにちは、基盤チームの往蔵です。 基盤チームでは現在、マルチプロダクトでのユーザーのログインの体験を改善すること等を目的として認証基盤の開発を行なっております。 今回、Access Token、Refresh Tokenをどのように管理するかの観点で意思決定を行なったので、それについての紹介をしようと思います。 背景",
-   "score": 31
+   "score": 61
   },
   {
    "title": "オープンソースAIを議会に認めさせ勢力を拡大しようと支持者らが集結中",
@@ -1036,7 +1676,7 @@
    "category": "world",
    "lang": "en",
    "date": "2026-12-25T05:56:40+00:00",
-   "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+   "summary": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
    "score": 0
   },
   {
@@ -1046,7 +1686,7 @@
    "category": "it",
    "lang": "en",
    "date": "2026-12-25T05:34:38+00:00",
-   "summary": "Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 964 # Comments: 3",
+   "summary": "Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 1339 # Comments: ",
    "score": 0
   },
   {
@@ -1197,7 +1837,7 @@
    "lang": "ja",
    "date": "2026-12-25T04:53:00+00:00",
    "summary": "古川俊治デジタル相は25日、政府の行政手続きサイト「マイナポータル」のシステムへの不正アクセスに伴い、個人情報が漏洩した可能性があると発表した。9000人ほどのマイナンバーを含む約30万人分の情報が漏洩したおそれがある。閣議後の記者会見で説明した。デジタル庁は19日に不正アクセスを検知して同日中に通信を遮...",
-   "score": 113
+   "score": 128
   },
   {
    "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
@@ -1257,7 +1897,7 @@
    "lang": "ja",
    "date": "2026-12-25T04:41:36+00:00",
    "summary": "古川デジタル大臣は、オンライン上で行政手続きができる「マイナポータル」のシステムに不正なアクセスがあった影響で、およそ9000人分のマイナンバーを含む、およそ30万人分の個人情報が漏えいした可能性があ…",
-   "score": 552
+   "score": 605
   },
   {
    "title": "マイナポータル不正アクセス 約30万人分 情報漏えいか",
@@ -1277,7 +1917,7 @@
    "lang": "ja",
    "date": "2026-12-25T04:30:37+00:00",
    "summary": "ただし、見つけられることと、侵入できることは別だ。社内や指定したVPN以外からの接続を遮断していれば、ホスト名を知られても通常は入れない。 WAFはあったのに、なぜ素通りされたのか 楽天証券によると、ステージング環境には2023年にWAF（Web Application Firewall）を導入していた。Webサイトに",
-   "score": 45
+   "score": 52
   },
   {
    "title": "酸化ガリウムで電子が2倍「重くなる」 次世代パワー半導体に新知見（EE Times Japan）",
@@ -1350,6 +1990,16 @@
    "score": 55
   },
   {
+   "title": "食べログ開発本部の2026年振り返り ― 食べログなりのAIエージェント駆動開発を模索した1年 - Tabelog Tech Blog",
+   "link": "https://tech-blog.tabelog.com/entry/advent-calendar-20261225",
+   "source": "はてブ テクノロジー",
+   "category": "it",
+   "lang": "ja",
+   "date": "2026-12-25T04:08:59+00:00",
+   "summary": "はじめに この記事は 食べログ Advent Calendar 2026 の25日目、最終日の記事です。 改めまして、食べログカンパニー 開発本部長の月澤です。今年の1月に入社して、もうすぐ1年になります。 前職では建設系のスタートアップで働いており、CTOとして5年間開発チームを率いてきました。色々一区切りということ",
+   "score": 9
+  },
+  {
    "title": "東証後場寄り 日経平均は下げ幅拡大 一時400円安 アドテストが一段安",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xWG9aNXFxdVpqWW85NHJRWjZvRzJVME5IU1B5MzB2eGtvSEhGdXdNU3dGVmRObHZXSUxwemN4SEdDVFV1Ukd6WmZaQzJ4X0pvbHBlcU5MUXdSWl9YZUpxZTNKbWZ4UU80SU1hbQ?oc=5",
    "source": "日本経済新聞",
@@ -1397,7 +2047,7 @@
    "lang": "ja",
    "date": "2026-12-25T03:53:29+00:00",
    "summary": "国立情報学研究所の大規模言語モデル研究開発センターがAIモデル「LLM-jp-4.2」を2026年12月25日に発表しました。オープンウェイトモデルとして公開されており、無料でダウンロードしてローカルで実行可能です。 LLM-jp-4.2 モデルの公開 ｜ 国立情報学研究所 大規模言語モデル研究開発センター https",
-   "score": 22
+   "score": 33
   },
   {
    "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
@@ -1407,7 +2057,7 @@
    "lang": "ja",
    "date": "2026-12-25T03:53:08+00:00",
    "summary": "この記事は2026年の e2e Advent Calendar の25日目です。 このところ「単体テストは捨てろ、全部E2Eでやれ」というやや過激な発言を見ることが増えてきました。あんまり経緯を知らなかったんですが、Thorsten Ballのツイート が火種だったらしいです（とこの記事を読んで知りました）。 別に無理",
-   "score": 35
+   "score": 68
   },
   {
    "title": "セカスト通販、クレカ情報5.4万件漏えい 全ケタ＋セキュリティコードも ログに6カ月間記録「適切でなかった」",
@@ -1417,7 +2067,7 @@
    "lang": "ja",
    "date": "2026-12-25T03:49:11+00:00",
    "summary": "セカンドリテイリングは12月25日、中古品の買取・販売を手掛ける「セカンドストリート」の公式サイトが不正アクセスを受け、通販サイトを利用した顧客のクレジットカード情報と個人情報5万4059件が外部に漏えいしたと発表した。 漏えいした情報には、クレジットカード番号（全ケタ）、カード名義、有効期限、セキュリテ...",
-   "score": 244
+   "score": 275
   },
   {
    "title": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
@@ -1437,7 +2087,7 @@
    "lang": "ja",
    "date": "2026-12-25T03:45:18+00:00",
    "summary": "最近、AIの進歩が目覚ましいですね。2022年末にChatGPTが出てきた時には、コンピュータと会話ができることに驚いていたわけですが、いまでは数学のミレニアム問題を解決しても、「⁠また解いたんだ」となるだけになってしまいました。人間の慣れというのは恐ろしいものです。このエッセイでは、AIの進歩と社会がそれをど...",
-   "score": 81
+   "score": 96
   },
   {
    "title": "教皇、聖夜のミサで祈り Xマスの平和育つように（共同通信）",
@@ -1457,7 +2107,7 @@
    "lang": "ja",
    "date": "2026-12-25T03:41:10+00:00",
    "summary": "最近、Xで職場の飲み会に参加するべきか否かという話が盛り上がっている。勤務時間外にわざわざ自分のお金を払ってまで上司や先輩と飲みたくない、仕事は勤務時間内にきちんとやっているのだから問題ない、という意見も多い。 しかし、今後AIが仕事のかなりの部分を担うようになることを考えると、若いうちから人との付...",
-   "score": 158
+   "score": 205
   },
   {
    "title": "「マイナポータル」も…相次ぐサイバー攻撃 11月までに6億7000万件の情報流出か エストニアでは中高生にもIT教育 背景に“国家規模の攻撃”【報道の日】（TBS NEWS DIG Powered by JNN）",
@@ -1498,6 +2148,16 @@
    "date": "2026-12-25T03:25:41+00:00",
    "summary": "",
    "score": 9
+  },
+  {
+   "title": "セカンドストリートのセカンドリテイリング、顧客情報5.4万件漏洩 カード情報含む",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zSmNBdVpLV0dlZGlLVkIxWGRLMi1hNTAteWJIbmR4OXFCajNpTTkyVllYQ2VxemlJcU13bXRySGpkQTIwbTZHOGJWVEh1VUNfUWlkYjJvUVhqWVVmakFPUURHckNPeGZGUkZUbQ?oc=5",
+   "source": "日本経済新聞",
+   "category": "economy",
+   "lang": "ja",
+   "date": "2026-12-25T03:25:28+00:00",
+   "summary": "",
+   "score": 0
   },
   {
    "title": "【速報】経産省がサカナAIに最大220億円支援",
@@ -1576,7 +2236,7 @@
    "category": "it",
    "lang": "en",
    "date": "2026-12-25T03:05:17+00:00",
-   "summary": "Article URL: https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/ Comments URL: https://news.ycombinator.com/item?id=51045657 Points: 134 # Comme",
+   "summary": "Article URL: https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/ Comments URL: https://news.ycombinator.com/item?id=51045657 Points: 230 # Comme",
    "score": 0
   },
   {
@@ -1660,6 +2320,16 @@
    "score": 0
   },
   {
+   "title": "AI同士の奇妙な「合同結婚式」、その一部始終",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcU1XdTlQbjloQnRjMWlycmR5dEpqTlpJQnFST01QamRDd3AxX0NKS3ZXRjlEdHBzT1lLSXRYMDFmbE5OUTd1eXBLa0RzbnVtaHZtZkRlT1JxSGNNTUZsajFxT21mdEFGdWxUdjh2RjRZaVJGQkp1cklMMlFvT0xoX3duTDFSaU9tM3d2Y3NiSlpWSE1WZS1qTjI1cWd0d29SYUNJUmhTUV9LN3M?oc=5",
+   "source": "WSJ",
+   "category": "economy",
+   "lang": "ja",
+   "date": "2026-12-25T02:42:00+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
    "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
    "source": "Al Jazeera",
@@ -1696,6 +2366,16 @@
    "category": "economy",
    "lang": "ja",
    "date": "2026-12-25T02:34:12+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "欧州27年は選挙イヤー 焦点は",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50V2dWWVVmLW5McHJOMjFEQnpDb0hmSEdGUExxY2JBSnJFTFNLaEJYWmtzLWtwMmR1QjNsNWRvc0pDVkx0NmhILWpuTzdiUlc4?oc=5",
+   "source": "Yahoo!ニュース",
+   "category": "world",
+   "lang": "ja",
+   "date": "2026-12-25T02:33:39+00:00",
    "summary": "",
    "score": 0
   },
@@ -1827,7 +2507,17 @@
    "lang": "ja",
    "date": "2026-12-25T02:01:51+00:00",
    "summary": "※この記事は、私が手書きで書いております。AIは全く書いておりません。ブログぐらい手書きでやらせてくれや！ 40を過ぎてからピタッとブログ執筆ホルモン分泌が無くなってしまい、毎月1本書くはずが、そろそろ年に1本になってしまう勢い... 2026年は私にとっても業界にとっても、大きな変革の幕開けの年になったように...",
-   "score": 30
+   "score": 34
+  },
+  {
+   "title": "イラク、タンカー攻撃で被害7億ドル超",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16a19udC1fU1ZxTDg2d2hyaHJyTWNoVzREZktVbEJHazBvQUc2VWVXanRkWVFzSXdHSHhFQVBLMmpCdy1EQngySDEwVVhYQVphWHJydUgyTDdadzdSTjhFY0NjdmlfUGwxQlRvWW9aa2hKNzZhNUVLSlJXMXVfd9IBgwFBVV95cUxQa2NIWnUtVkp6d2VYeXFnNEpZbUVMMHB0MjNGR21jbGdVME5xSDZ2dDl5RmZLWk40UHRMS3pUSUZqN3NWRkFObVpIQTRYZ0pDUUI1elFUSkk3dERzWXVBNXFzak5ETElsZ2lZZl9yWWZNS0lTemdhNGtmWHZSb1F0YlN6MA?oc=5",
+   "source": "ｄメニューニュース",
+   "category": "world",
+   "lang": "ja",
+   "date": "2026-12-25T02:01:00+00:00",
+   "summary": "",
+   "score": 0
   },
   {
    "title": "老舗ISP「ベッコアメ」終了へ 32年の歴史に幕 「設備老朽化」で GMOインターネットが発表",
@@ -1860,6 +2550,16 @@
    "score": 0
   },
   {
+   "title": "冬休みにAIを学ぶなら、Claude、OpenAI、Grok、Google、AWS、Microsoftの公式学習サイト6つを比較 | テクノエッジ TechnoEdge",
+   "link": "https://www.techno-edge.net/article/2026/12/25/6162.html",
+   "source": "はてブ テクノロジー",
+   "category": "it",
+   "lang": "ja",
+   "date": "2026-12-25T01:32:47+00:00",
+   "summary": "（2026年12月24日時点、各サイトの記載による） Claude Academy（Anthropic）Claude Academy Claude Academyは、日本語の表示に対応しています。 コース一覧には32本が並び、「Claude 101」「Claude Code 101」などの製品入門、AIと協働する考え方",
+   "score": 18
+  },
+  {
    "title": "最も人間を見下すAIはどれなのか調べた結果「Claude Opus 5.6」が前モデルを抜いて1位に",
    "link": "https://gigazine.net/news/20261225-most-condescending-model/",
    "source": "はてブ テクノロジー",
@@ -1887,6 +2587,16 @@
    "lang": "ja",
    "date": "2026-12-25T01:29:51+00:00",
    "summary": "GMOグループ各社への不正アクセスによるサービス停止や情報漏えいなどが相次ぐ中、荒波の上場となりそうだ。",
+   "score": 0
+  },
+  {
+   "title": "【本日みつけたお買い得品】約1万5千円引き！ADATAの2TB SSDがAmazonのセールでオトク！",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qZjNGY2lhQm00TFh6Qlh5Q2pZblNzRjYxUU51NTBPX1N6SkhRVEgtTWs2RWJuT0QxZ0pVb1FKMmk2YkVkQ210NHptVzNLQWozUWhBcXlhcXI3ajB4NENtazdWRnRRVllUMHVWeFFCNXBaaV9m?oc=5",
+   "source": "PC Watch",
+   "category": "it",
+   "lang": "ja",
+   "date": "2026-12-25T01:21:25+00:00",
+   "summary": "",
    "score": 0
   },
   {
@@ -2050,6 +2760,16 @@
    "score": 0
   },
   {
+   "title": "酸化ガリウムで電子が2倍「重くなる」 次世代パワー半導体に新知見：大電流／高周波で動作するデバイスの設計指針に",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CRnFnbjFMc2pGTlBrYW16cEZrODBSMzQ4UVdkaUx3REdTdlpDekZRUXNNaThWM1BMN09PSW9ZSlBiRG94Y3duNVpPUXIxamJxMFVJZ3k1dmdYQmJtc1dmX1FNOVREOFJqcm9sYWpZMA?oc=5",
+   "source": "EE Times Japan",
+   "category": "science",
+   "lang": "ja",
+   "date": "2026-12-25T00:30:00+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
    "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
    "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
@@ -2107,6 +2827,16 @@
    "lang": "ja",
    "date": "2026-12-25T00:11:33+00:00",
    "summary": "",
+   "score": 0
+  },
+  {
+   "title": "The Nairobi roundabout home to 50 churches",
+   "link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "date": "2026-12-25T00:09:13+00:00",
+   "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
    "score": 0
   },
   {
@@ -2220,6 +2950,16 @@
    "score": 0
   },
   {
+   "title": "トランプ政権がキューバ攻撃検討と米紙報道 圧力強化指示、ルビオ国務長官は慎重",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYnRGTEFFbGFGTzhyN0VINmdyZnkyblNsWE9TUllGdzVRYV9NUGRGMjJHcDFqMk10N0RVTTJzZThwaUE0UlF1RDF5QzM3R1FJSWkzN1owZ0hvX2JYSjk5YVNZN2JmaldBMFFtVENaMzFUclU3SzlyVTVfM1J4SU5NTzNuRm1HckYtaXdZUg?oc=5",
+   "source": "産経ニュース",
+   "category": "world",
+   "lang": "ja",
+   "date": "2026-12-24T23:40:11+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
    "title": "In call with Macron, Iranian president rejects cyberattack accusations",
    "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
    "source": "Al Jazeera",
@@ -2320,6 +3060,16 @@
    "score": 0
   },
   {
+   "title": "DR Congo floods kill at least 115 in Kinshasa",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "date": "2026-12-24T23:14:26+00:00",
+   "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+   "score": 0
+  },
+  {
    "title": "メタのAI眼鏡 オランダで販売禁止",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmNWwtUDNiZWREWDR1bklGR2ZhOEM0M2lDNTdPV3N5eWlSa01iQ2VpMHNBQjF0RjlMVjhkX0Q4TUdHcjlnNGVya200ZHNzb0RX?oc=5",
    "source": "Yahoo!ニュース",
@@ -2347,6 +3097,16 @@
    "lang": "ja",
    "date": "2026-12-24T23:00:00+00:00",
    "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
+   "score": 0
+  },
+  {
+   "title": "INFOBARで15年ぶりガラケー回帰。ポチポチがなつかしいけど…けっこう戸惑う",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xekdQTWt5ZVhOR1FaaUk4dTVTMzkwS2FvQUFkLWt5eHZIcmVadlh5TVVua01vVlpJY1pXUVV1VnNEWHFzZ1lzQk8zdElZbUdUNGo0WW1LQzJhbmNsdEpGZQ?oc=5",
+   "source": "Gizmodo",
+   "category": "it",
+   "lang": "ja",
+   "date": "2026-12-24T23:00:00+00:00",
+   "summary": "",
    "score": 0
   },
   {
@@ -3180,6 +3940,16 @@
    "score": 157
   },
   {
+   "title": "ローカル開発環境をDependabotで安全に更新する | おそらくはそれさえも平凡な日々",
+   "link": "https://songmu.jp/riji/entry/2026-12-25-local-dev-updates-with-dependabot.html",
+   "source": "はてブ テクノロジー",
+   "category": "it",
+   "lang": "ja",
+   "date": "2026-12-24T16:31:40+00:00",
+   "summary": "tl;dr サプライチェーン攻撃が怖いので、vimやzshのプラグインをNix Flakesで管理し、DependabotとAgentic Workflowを使って差分をレビューした上で更新するようにした Gitリポジトリで提供されるプラグインシステムのリスク 開発ツール、例えば、vimやzsh等のプラグインはGitリ",
+   "score": 14
+  },
+  {
    "title": "Two Indian crew missing after tankers struck off Oman coast",
    "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
    "source": "Al Jazeera",
@@ -3270,6 +4040,16 @@
    "score": 0
   },
   {
+   "title": "@NewsFromGoogle のポスト on X（2026-12-24 00:46） / X",
+   "link": "https://x.com/NewsFromGoogle/status/2135763894199050439",
+   "source": "はてブ テクノロジー",
+   "category": "it",
+   "lang": "ja",
+   "date": "2026-12-24T15:09:21+00:00",
+   "summary": "",
+   "score": 4
+  },
+  {
    "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
    "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
    "source": "Al Jazeera",
@@ -3287,7 +4067,7 @@
    "lang": "ja",
    "date": "2026-12-24T15:00:06+00:00",
    "summary": "この記事は Go Advent Calendar 2026 の 25 日目の記事です。 Go 1.28 のリリースノートの下書きに、こんな 1 行がありました。 When Unquote is applied to a string containing a single-quoted rune literal, it",
-   "score": 0
+   "score": 7
   },
   {
    "title": "データ通信不可の「INFOBAR ZERO」はどう使う？ 最適な活用法とおすすめSIM／プランを徹底検証：スマホ料金プランの選び方（1/2 ページ） - ITmedia Mobile",
@@ -3990,6 +4770,16 @@
    "score": 376
   },
   {
+   "title": "ヒズボラ、クリスマス中は反政府デモ実施せずと表明",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VZm9RRS16VkhNSjVSY21WS1o2cGQtNTBBMDRMcXkzdkUtSkI3NFVsSVJtZGxKYXpsY09FS1Z2aFFadkVBUnRnTjNYUFFiSElkMHpNYVU3VEprNmpjeEt6UEtranFRWmNxWjVFc0Vn?oc=5",
+   "source": "Infoseek",
+   "category": "world",
+   "lang": "ja",
+   "date": "2026-12-24T10:01:27+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
    "title": "気象庁、アップル子会社のiTunesとマイクロソフトに天気予報の業務許可",
    "link": "https://k-tai.watch.impress.co.jp/docs/news/2167794.html",
    "source": "はてブ テクノロジー",
@@ -3998,16 +4788,6 @@
    "date": "2026-12-24T10:01:21+00:00",
    "summary": "",
    "score": 77
-  },
-  {
-   "title": "ヒズボラ、クリスマス中は反政府デモ実施せずと表明",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0R2M0QmhsUmlVcHo2WHJ5c3JjYVhkUlgxVEVGR3pjbm15QnI1LUJaVWVNR011T0Q4VVEtQ2ZENjQycFRfb0JaanpKMEYwSGU4N0NQQTktTno1R0doc0EycnV6STVWZ2NDbjdHZg?oc=5",
-   "source": "Infoseek",
-   "category": "world",
-   "lang": "ja",
-   "date": "2026-12-24T10:01:00+00:00",
-   "summary": "",
-   "score": 0
   },
   {
    "title": "dカードの還元率が2027年1月から0.5％に半減 これまで通り1％還元を維持する方法は？：スマホ決済のお得な活用術 - ITmedia Mobile",
@@ -4090,9 +4870,29 @@
    "score": 14
   },
   {
+   "title": "旧統一教会の韓鶴子総裁に懲役２年４月の実刑判決、ソウル高裁「民主主義損なう行為」…前大統領の妻らに金品",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nMWtLTDdxZjRfcTNBQ2ptb0c4b21oS0c0dm5rZTJyTkgwcFdZMUVhQkUyVUNsOFpaNDByT2lTSFB1Rk9kZ0hWX1hXUF9HRDljeXBfWnhDV3pPeDEwVUN3VlJn?oc=5",
+   "source": "読売新聞",
+   "category": "world",
+   "lang": "ja",
+   "date": "2026-12-24T09:40:00+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
    "title": "日銀 年明け“追加利上げ”は 総裁「AIが判断のポイント」（テレビ朝日系（ANN））",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zRERPVWQ5R3BCdzJ4RUxOZkpxMUx2X0w5MTJLUk5LYV96X3otQWl0cGlwNE9ZNnI4ZERFSk9sOG5mOVFyZ3ZGc3VvcTJ3NDFDamw1N2ZWaXpCcm5mNnhYaGIwNGZzdXFTTXJtZzdnOXpUR1I1Q182MnpVY3NLaUE?oc=5",
    "source": "Yahoo!ニュース",
+   "category": "it",
+   "lang": "ja",
+   "date": "2026-12-24T09:31:57+00:00",
+   "summary": "",
+   "score": 0
+  },
+  {
+   "title": "日銀 年明け“追加利上げ”は 総裁「AIが判断のポイント」",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsbVI2QnVFaUFMQmI0U0JCLWlERUhuSUM1NGFETFQ5NzlPS0ZrY0RSOFI0SVhfR3ZvNVY0R1MybTJaeXpJWlczRVp0N091RkFGcEI3eTBOZ0Y0NFA3UGtQcFdiVE5NY1ZXRTg4QW56RWZDdw?oc=5",
+   "source": "テレ朝NEWS",
    "category": "it",
    "lang": "ja",
    "date": "2026-12-24T09:31:57+00:00",
@@ -5307,806 +6107,6 @@
    "lang": "ja",
    "date": "2026-12-24T03:33:00+00:00",
    "summary": "",
-   "score": 0
-  },
-  {
-   "title": "音声指示でMacを自動操作できるAIツール「Hover」が登場、人間の代わりにマウス操作や文字入力を実行可能",
-   "link": "https://gigazine.net/news/20261224-hover-holo-4-pc-using/",
-   "source": "はてブ テクノロジー",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T03:32:06+00:00",
-   "summary": "フランスに拠点を置くAI開発企業のH CompanyがMac自動操作ツール「Hover」を発表しました。 Meet (Holo) Hover: our latest open source project that reminds us that humans are not made to click on mice",
-   "score": 11
-  },
-  {
-   "title": "光り輝く冬のモスクワ、費用は前年3割増しの10億円超 街頭装飾で戦時下の不満そらし？",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBySXJteDFNT1pDMzJ4U1czZW8tTmE0NWtCSlBPeFlBTGUtMmRSazBZMXJUYmdwVlJJOUVVVkdjd3hkUTNIWjkwOVhXYWNLbm5KTjd2QmxlV2RjZlpTQXpqdVRtRHoxZXlIaW9yMTd0NlkzRkphUFE?oc=5",
-   "source": "産経ニュース",
-   "category": "world",
-   "lang": "ja",
-   "date": "2026-12-24T03:26:12+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
-   "source": "Al Jazeera",
-   "category": "world",
-   "lang": "en",
-   "date": "2026-12-24T03:25:47+00:00",
-   "summary": "Residents in Bolivia's La Joya community are searching through mud and debris after a river overflowed.",
-   "score": 0
-  },
-  {
-   "title": "アンソロピック、AIの「大群」が業務実行 外部調査で実態判明 - 日本経済新聞",
-   "link": "https://www.nikkei.com/article/DGXZQOGN23D6R0T21C26A2000000/",
-   "source": "はてブ テクノロジー",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T03:24:23+00:00",
-   "summary": "【シリコンバレー=山田遼太郎】人工知能（AI）開発の米アンソロピックで業務の多くをAIエージェントが担う実態が外部機関の報告で22日、明らかになった。社員の背後で数十万のAIの「大群」が稼働し、AI用掲示板で指示を出し合っているという。AIの安全性を評価する米NPOのMETR（メーター）が同日、アンソロピック社内に..",
-   "score": 15
-  },
-  {
-   "title": "AnthropicがClaudeによる暗号技術の研究ノート222件を公開、ビットコインやZcashの耐量子暗号への移行についても分析",
-   "link": "https://gigazine.net/news/20261224-anthropic-claude-cryptography-research-notes/",
-   "source": "はてブ テクノロジー",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T03:22:47+00:00",
-   "summary": "AI開発企業のAnthropicがAIモデルのClaudeによる暗号技術の研究ノートをGitHubで公開しました。222件におよぶ研究ノートには、仮想通貨のビットコインやZcashで使われている暗号技術を量子コンピューターによる攻撃に耐えられるものへ移行するための検討も含まれています。 anthropics/crypt",
-   "score": 4
-  },
-  {
-   "title": "「就業者支援金」最大2.7万円へ 2027年度から2年間 政府高官「税収の上振れあり2000円引き上げ」",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FWjN0Q3lmM2RGcGpxUVJCZ2FBM1Fic1E0MExTYTJGY0NtYmIyaHlfQml2QkhJbTNLUGJwa0N1VXR3eUhobVRLVmJLVS1fd2RweFE3eVVpc0I0dDFlT1FIZWh1U3JYczkyR1lpaEJlVFl5enhOZlFMR2c3ZnFjdjA?oc=5",
-   "source": "Yahoo!ニュース",
-   "category": "economy",
-   "lang": "ja",
-   "date": "2026-12-24T03:20:37+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-   "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "world",
-   "lang": "en",
-   "date": "2026-12-24T03:20:17+00:00",
-   "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-   "score": 0
-  },
-  {
-   "title": "パソコン専門店 不正アクセスで727万人余の情報漏えい可能性",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mT01pQ2toVHQzQ0NIZktIYXNkQzRiRE9WeWNZbEV6UjZZZXBpalJYbWZvUmc2OUJHNG45OGlXZmJsN2ZWZGRGaEZONGpzbGRidktjNWdlM0ViY284TzVn?oc=5",
-   "source": "NHKニュース",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T03:18:49+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "物価高で“今年のクリスマスケーキ”は「シャトレーゼ」で安く済ませようと思ったら、14cmでなんと「4320円」！ ママ友は「5万円」もする有名ホテルの“豪華イチゴケーキ”を予約したそうですが、いくらかけるのが普通でしょうか？ 平均額を解説！",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xQmJGVGhYN2htM3Q2anJ6VTM2X21iQzA4X0dmdkJ2WVdSbDBQQTUwMkJxWmU1bm5VSmR1akh4a0g0d0dLS3FQYnFfMzNNUk9GQTE2aDhDd3pVVk14M2Fn?oc=5",
-   "source": "ファイナンシャルフィールド",
-   "category": "economy",
-   "lang": "ja",
-   "date": "2026-12-24T03:10:37+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "競輪の基幹システムに不正アクセス、24日の全レース中止 「競輪公式投票CTC」会員情報流出か",
-   "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004368/",
-   "source": "ITmedia NEWS",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T03:05:07+00:00",
-   "summary": "漏えいした可能性があるのは、「KEIRIN.JP」（「競輪公式投票CTC」会員）の顧客情報で、範囲と影響は調査中。",
-   "score": 0
-  },
-  {
-   "title": "アンソロピック、AIの「大群」が業務実行 外部調査で実態判明",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9odGtKR2xJQWwxQ3BOOC0xRVBOWXY5T3h0a1B0Z3Z5d1hURGhlaHI5VDljRnpCS3dmR3UtcVd4QVNHeDY2RmNBUHVvOVdXZFA1NWFrdGFvV1pPU2N1eHk2QlRKQUhiZExERWcybg?oc=5",
-   "source": "日本経済新聞",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T03:04:30+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "住友ゴムはなぜ米AI新興を買ったのか タイヤから「車両全体の故障予知」へ",
-   "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004280/",
-   "source": "ITmedia NEWS",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T03:04:00+00:00",
-   "summary": "グローバルニッチは高い技術力を持つ一方で、知名度が実力に比べて劣り、ITを駆使して海外でのブランディングや販売に生かしていることも多い。今回はタイヤ、スポーツ用品製造などを手掛ける住友ゴム工業を取り上げる。",
-   "score": 0
-  },
-  {
-   "title": "日経平均株価が反発 午前終値は320円高の6万517円",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53ZzdRMGZrSG4zTTczMktHRlliQ1JhVlhHVEdweVoxSjA4bkdJNjJ4MWtZZ0R5b0Y2VWtBamY0ZGpYcERHamltMExGY2c1Vi1tcjMwWk90SC12RzNXZEhnalVjTDROYXczQWQzbw?oc=5",
-   "source": "日本経済新聞",
-   "category": "economy",
-   "lang": "ja",
-   "date": "2026-12-24T03:03:17+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "A sonnet for another machine",
-   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-   "source": "Hacker News",
-   "category": "it",
-   "lang": "en",
-   "date": "2026-12-24T03:02:35+00:00",
-   "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 390 # Comments: 387",
-   "score": 19
-  },
-  {
-   "title": "「吾輩」「麻布十番」「〆切」などを正しく読める日本語音声合成AI「LongTail-TTS」をSakana AIが無償公開",
-   "link": "https://gigazine.net/news/20261224-sakana-ai-longtail-tts/",
-   "source": "はてブ テクノロジー",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T03:01:59+00:00",
-   "summary": "日本のAI企業であるSakana AIが日本語音声合成モデル「LongTail-TTS」を公開しました。「吾輩」「麻布十番」「〆切」といった書き言葉を正しく読めるのが特徴です。 書き言葉に強い日本語 TTS モデルと、読みの評価ベンチマーク SpeechFreq-Yomi https://pub.sakana.ai/j",
-   "score": 22
-  },
-  {
-   "title": "天才は美空間から生まれる インドの数学者ラマヌジャン「寝てる間に神様が教えてくれる」 話の肖像画 数学者・作家 藤原正彦＜22＞（産経新聞）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXSjA1MkZIN1Q3ZFNCMXFqMzBrNFNiSHRnZ2xnNTM0M0xIdnRLUk15V0xTTUpib29OTHRSRDJFclByWkZQeGU2X2xWVUc0V1Z0c0FwRTlVOTJqRVJVZTdBRTFCczBTMF85aEc5VUc5SHU2WDF6MEpXbnJwRlpYVjA?oc=5",
-   "source": "Yahoo!ニュース",
-   "category": "science",
-   "lang": "ja",
-   "date": "2026-12-24T03:00:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "初めての登校日にUFOに誘拐された…4分の3を超える子どもたちに《偽の記憶》を刷りこませた驚くべき\"実験の手口\"",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MVmJtWGtPVjJ3VEcyTkhkSnlwWHMwbXVNYWg4dVNBb2pBVUZIdFlQa2N6OU5MRnhmemthdUpNT21jLWZrT2VMazFIekJzZWRwaTR2T2xhZ3hmbGVHRHZF?oc=5",
-   "source": "東洋経済オンライン",
-   "category": "science",
-   "lang": "ja",
-   "date": "2026-12-24T03:00:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "「産む場所なくなるほど悲惨なことはない」産婦人科医会緊急会見",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ub1lHRThhVFNENVNKcFlWVUZrczNzQTlJSW1WWnpGV3BzOWpjMUcwNE5wU3NzSGQ2bzZiOFI0dVhEM3lFaVFzSWhiQkJ5MnNIMENJ?oc=5",
-   "source": "m3.com",
-   "category": "economy",
-   "lang": "ja",
-   "date": "2026-12-24T02:59:05+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "Windows標準搭載の「フォト」をAIエージェントで高速化・高機能化した際に得た教訓をMicrosoftが解説",
-   "link": "https://gigazine.net/news/20261224-microsoft-photos-ai/",
-   "source": "はてブ テクノロジー",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T02:57:28+00:00",
-   "summary": "MicrosoftはAIエージェントを活用してWindowsの写真管理アプリ「フォト」のフロントエンドをゼロから書き直したことを2026年11月に発表しました。AIエージェントを活用した開発過程で得られた知見について、Microsoftが公式ブログ「Command Line」で解説しています。 When agents ",
-   "score": 4
-  },
-  {
-   "title": "ゆうちょ銀と信金がATM提携へ",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OUjlNTHBFa2lZOU1TOTNnQVd1SnZhbzFNX01KVl9XMEc2bWdNOG1MQ0RzZWRKUnlWdDVVQkw1Ymg0b3Z1aE1aeWFkTW1BeW9w?oc=5",
-   "source": "Yahoo!ニュース",
-   "category": "economy",
-   "lang": "ja",
-   "date": "2026-12-24T02:53:08+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "【12/29まで】Googleのホリデーセールで「Pixel 11」シリーズが実質最大「14万5000円引き」に！ 実際はいくらで購入できる？ 割引の仕組みと適用条件を解説（ファイナンシャルフィールド）",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRlpOb3FYR1RBSS1RRmQxVXRiYUJ5dExtRFRES3Q3eFR5WE9IYkNQUVdzYTNFSEI5V3EtVllNYjJnblZIZndQSGZ6LUNhZkRlWHMtd1pMTVRKdVl1UklRb2dpZnVwWGZiNjktaDNVbTE5cVduRzhVWDdaVXkzSlM5MXA3Sk9XaVl5?oc=5",
-   "source": "Yahoo!ニュース",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T02:52:27+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "NASAボイジャー1号の復旧に成功、解決の鍵は45年前の記録（CNN.co.jp）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92M1RIbVBlUENSdWlOTW1VbEt5eE50Y1VtV0dpUlUtaTRwSVlGVWxtYWk3Z2dRSzBjQ1JYaG9zRWFfRGNqbGdJNkM3bG84b3VOX3JtamtWYUpBSThxWURQWWZpd0t4NXdvWDBURF9pZ2Rlb2RmVjBSaGc3YXJDRk0?oc=5",
-   "source": "Yahoo!ニュース",
-   "category": "science",
-   "lang": "ja",
-   "date": "2026-12-24T02:46:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "NASAボイジャー1号の復旧に成功、解決の鍵は45年前の記録(1/2)",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fVHIyVDRkNHVhSEZEckZHdkhic2tHQmNSMUVTS0NhbE9teldSVWk4Qy11TjJKX1VrY1I0T3A1WDNHUDNhQm5oU0ZYUWhielJGeGIySQ?oc=5",
-   "source": "CNN.co.jp",
-   "category": "science",
-   "lang": "ja",
-   "date": "2026-12-24T02:46:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "NASAボイジャー1号の復旧に成功、解決の鍵は45年前の記録(2/2)",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10MWlOY1pqOHI4dDV3NG1vaDdnc1VoVGt3ZUJKLU1pWXdDb2hJVElPaFBZYzFnSENWdzk3VGhjd0JxQVc3WEZqZTQ5OXRkX3dzQXQ5T1Bpcw?oc=5",
-   "source": "CNN.co.jp",
-   "category": "science",
-   "lang": "ja",
-   "date": "2026-12-24T02:46:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "年間所得１４０万円以上の一部高齢者、介護保険料引き上げへ…「応能負担」を強化",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zdWRYSmpZeXRwLUR2WjNKbkxubENJQW9KeklXRElWbjBGdUo0dmpTTEpFOThhWWJNWGRPRzlMQlFaVkYwZWZYbkNtbklSTUFCd2htZmd5b2lGVEF1RzNNdm84bW5OZw?oc=5",
-   "source": "読売新聞",
-   "category": "economy",
-   "lang": "ja",
-   "date": "2026-12-24T02:45:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "ロシアのドローン撃墜で再び脚光 より進化した“防空車両”を新たな購入国が 既にウクライナで迎撃実績も",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZDM5OWVkenRBa3QtX01OOE5hQVRlMHdGa3RUYTc1MXFSZ01yUzhRNUZDRGZOdGREWWJWYkY0RHFpV0t2TXVGU1Y3RjJPV0R5eGNYUFAyZXJNYUpySVp0VmdmUWxFcUJjTjZIYWRsdFhZS1JaNTNZMGNZWXdHb2NIM0pERm9femJC?oc=5",
-   "source": "carview!",
-   "category": "world",
-   "lang": "ja",
-   "date": "2026-12-24T02:42:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "新卒2年目が失敗から学んだ、AI時代にエンジニアとして手放してはいけないもの - Speee DEVELOPER BLOG",
-   "link": "https://tech.speee.jp/entry/keep-understanding-and-judgment",
-   "source": "はてブ テクノロジー",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T02:40:41+00:00",
-   "summary": "※この記事は、2026 Speee Advent Calendar24日目の記事です。 昨日の記事はこちら こんにちは、Housiiでエンジニアをしている田中一城です。Speeeにエンジニアとして入社して、約2年が経ちました。 1年目は、実装やコードレビューを中心に、時には設計にも苦戦しながら、事業として必要な開発物を",
-   "score": 79
-  },
-  {
-   "title": "社内でローカルLLMを構築して使ってみた話",
-   "link": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
-   "source": "Zenn",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T02:39:11+00:00",
-   "summary": "ど根性〜 VCRSTORY面白いですよね。 ケンシロウです。 この記事は \"株式会社GENDA アドベントカレンダー2026 24日目\" の記事です。 7月末にありました情シスSlack7周年でお話しした内容です。 1.背景 2.構築 3.使ってみた 4.まとめ 夏頃に、社内でいろんなモデルが使われてたころ、 「ローカ",
-   "score": 0
-  },
-  {
-   "title": "新型無人補給船「ＨＴＶ―Ｘ」愛称決める投票開始、候補は「おおわし」「こうのとりＸ」など…ＪＡＸＡ",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TRmhpeXF1UnZWVkw3eHRUbHlPOVd3YkllTDJ6UUdJTm1Id2s5emZYM0N6Yk43dGlsSko5Q0h4amdITDhnbUIyUF9aR2V5ZnlVMktMOXVhSUI4TmMwek0xV2VmWGo?oc=5",
-   "source": "読売新聞",
-   "category": "science",
-   "lang": "ja",
-   "date": "2026-12-24T02:35:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "ロイターの写真で見る２０２６年（上）",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcnRJS2VTa1BtMzBYTUZfTEFqRkgyTVhHSW1XeXhicVlUQ1RFSDh2NG9Oamo0a0FxSWxOeXlQUHFOdnhCZFpHbTl3VTY0Y283WHBOSnZuWm0ySGdvX0pNSW5YMEFsajFheVRES1RRWGlZUjgwYXBOTFgtcEtVZDc5Tmp2eU12cjJWNXc1OGpXNl9MMG8?oc=5",
-   "source": "Reuters",
-   "category": "world",
-   "lang": "ja",
-   "date": "2026-12-24T02:34:46+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "Can West Africa stay economically united after the Sahel split?",
-   "link": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
-   "source": "Al Jazeera",
-   "category": "world",
-   "lang": "en",
-   "date": "2026-12-24T02:33:44+00:00",
-   "summary": "Trade and transport links still bind the Sahel states to their former ECOWAS partners.",
-   "score": 0
-  },
-  {
-   "title": "老舗・無償の定番PDF加工ソフト「pdf_as」がメジャー更新、Rust/Tauri 2で全面刷新／OCR、MCPサーバー機能も拡充、デザインもモダンに",
-   "link": "https://forest.watch.impress.co.jp/docs/news/2167512.html",
-   "source": "はてブ テクノロジー",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T02:32:44+00:00",
-   "summary": "",
-   "score": 19
-  },
-  {
-   "title": "会話するAIペンダントが月額約16万円に大幅値上げ もはや話し相手を雇える金額 一体なぜ？",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PdkdUakdZSUVwNzllX0EyUXFsTkpIVlJ5N2hYdVRBQ21qQXlqbFFDTGJJeHZBcUE3TTJvNC1KRkJQZF9Jd2VJQUJRSmhJLUF0QmJhMUpWOEtXTHVpNldIOVR5SnUzMkZIeWVhckE3Vm5hUDNPSTRQNi1wZmxFYm8?oc=5",
-   "source": "Yahoo!ニュース",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T02:30:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "中国・ファーウェイは、エヌビディアに勝たずとも顧客を奪える 米国の規制が生む「乗り換え」",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84Y0hKSmhJdVJMc2pzcW9fclpqODgtNDBJaVlUWTVtNWExY2UyTG5yNDc0WjZPTFRfQWp6TlRvOWtPSW5kUDhPX0c5dEVzSHRmSmNUSTVaRTFWdw?oc=5",
-   "source": "Forbes JAPAN",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T02:30:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "「トラックを検知するもブレーキかけず」テスラのオートパイロット使用中の死亡事故、遺族が提訴（中央日報日本語版）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5idFZiTGVJblJ2MF9pOXNid0FxNzFaVFRBWndfVHlYSko4N2JLaTJPVmpjQXJBdFdrSFExMUFMSFdrdHhRQjg3YmJNMkt5QkpCQzV5cnBvUFZyX3hKd0lHZnZuYUdLekg0cktlZVRhTFRKVmRIS0o5VXd3NE9ObjA?oc=5",
-   "source": "Yahoo!ニュース",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T02:22:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか 銀行口座情報も",
-   "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004366/",
-   "source": "ITmedia NEWS",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T02:21:00+00:00",
-   "summary": "氏名や住所、銀行口座情報、購入情報などが含まれる一方、クレジットカード情報は含まれていないという。",
-   "score": 0
-  },
-  {
-   "title": "「スマートフォン・オブ・ザ・イヤー2026」開催 ハイエンド／コスパ部門で10機種を選定（要約）",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iMjB2ME1MNlU1d3lIcTNjemZuQUtsaWFlR19IMkJialQ0R015NzBKek5nWm53Wm9yZ2tpM2ZjaC1uZ1p1NEU5cHI4RlBEZ1F4d3F3LTljaHZlZkJJbzEtak5VMUdmQXJFeVhWN084QQ?oc=5",
-   "source": "ITmedia",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T02:11:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "「スマートフォン・オブ・ザ・イヤー2026」開催 ハイエンド／コスパ部門で10機種を選定 - ITmedia Mobile",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iMjB2ME1MNlU1d3lIcTNjemZuQUtsaWFlR19IMkJialQ0R015NzBKek5nWm53Wm9yZ2tpM2ZjaC1uZ1p1NEU5cHI4RlBEZ1F4d3F3LTljaHZlZkJJbzEtak5VMUdmQXJFeVhWN084QdIBaEFVX3lxTFBseUdoTDJvdFdBMzhyc21JV1BmQUJ6WERZNjBzOGFEMWFIejZzTUNKTktaMlJieDlPMWo1U1NBejR6MlJ3OVE3b0VaTDNlQkwyNjY0c0dkUkpiZ3g1a0NNVUsyTlQ1QnIt?oc=5",
-   "source": "ITmedia",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T02:11:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-   "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-   "source": "Al Jazeera",
-   "category": "world",
-   "lang": "en",
-   "date": "2026-12-24T02:10:17+00:00",
-   "summary": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
-   "score": 0
-  },
-  {
-   "title": "アンソロピック共同創業者がAIの急加速を予測…「2027年は2026年の10倍のスピードで変化する」 （海外）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ya2dIbXdBbTlHVVV3YnM4NlFjZmJ3eFBKOUVUTFF3TWtlSWhGQmlqUTRGN051bURUdkRUUldrSGVxSFFjbUpmOG1PX1BHT05XMUJiUEdwSTNZYjE1TjlrUklvQndFMEE3SXp5LWZqc3VzbEFtN0cxWE9ZWHBSQXM?oc=5",
-   "source": "Yahoo!ニュース",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T02:10:01+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "サッカー中に落雷、6人死亡11人負傷 南ア",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CVVhZbWVDZl9xZ2thVVB3WkxMY3FuWkFkWWtkZHJWQXcxS0pQUmdNSUxjLXdrU0R1UXVwN1BtM1poeWFrR0VMV0JFenlCSDU5emVxbjE1QWFRR0dXdzFB0gFkQVVfeXFMTS04ZzlsM1prblBLX0xSWkdzQW5fVDNDUkEycWF6YUxUNzZEVGlpbGV0a3ZqZGNZam5SSmVlMVh5QmhSMllhY2JYZU5CZzJEY3FsMTFzN3dybFB4YXlhdmZZSXYwWg?oc=5",
-   "source": "Infoseek",
-   "category": "world",
-   "lang": "ja",
-   "date": "2026-12-24T02:06:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "運転免許証の不適正流用は33道府県警に拡大 調査結果を公表 | NHKニュース",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261224de96629",
-   "source": "はてブ テクノロジー",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T02:04:37+00:00",
-   "summary": "運転免許更新の業務で警察が回収した古い免許証などの個人情報が捜査などに無断で流用されていた問題で、警察庁は24日に調査の中間報告書を公表し、あわせて33の道府県の警察で不適正な個人情報の取り扱いを確認…",
-   "score": 5
-  },
-  {
-   "title": "トランプのエヌビディア株救済策、対中AI半導体輸出規制法案に「期限直前の拒否権行使」も",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MVml0Wkc4aVpERjZieEp6eVBjeDJ6ME9uX091Rjl0VnFaRFc3VWVVbXBaMl9xWjJtZE1wR1lNQnZHRTVncHMzZlhVRGdRQmJzaEJEdVBoc3RQRUFvZnNCLWtsUVdYMHZQb0tzZjBPLTRnRkNDV1RSSXc3ZWlZUW8?oc=5",
-   "source": "Yahoo!ニュース",
-   "category": "economy",
-   "lang": "ja",
-   "date": "2026-12-24T02:00:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "「捨てカード」「捨て口座」…年末年始の情報流出への備え方とは",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xOUI3ZDc3N0Q0cEV5M09xMjhQSjFmREVwdzY3YzEwR1k5eDcwZjVsN1VUZ29XeGxKM0RwMkRWeHhUNldFdzhhajJKZmdidjVieHpvTVp4U291Zmk3TXBKeEZCbzgyb2ti?oc=5",
-   "source": "毎日新聞",
-   "category": "economy",
-   "lang": "ja",
-   "date": "2026-12-24T02:00:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "日産自動車株が一時14.5%高 ホンダ・トヨタと組んで経営再建に期待",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxNHoxNlNGQl9XdUdwMTZ5ODhhZC1WQWRPemkwcEpEOExYa3l2R09DUFFSeElGMWxUV1JlSUNMV0piaG5SeHFxdE9ENm1GSUtibzI2TGRPYl9YeHBabjBFVFRMdENjZm1PeU52OQ?oc=5",
-   "source": "日本経済新聞",
-   "category": "economy",
-   "lang": "ja",
-   "date": "2026-12-24T01:52:36+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "「副操縦士の体調不良」で約7時間遅延の大韓航空…「乗客1人当たり20万ウォンの賠償を」",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOXzVVMEhyZDMyVEpiemxmN3o1LVNVRXNGYWwzTVdFbV9QN0hDVXdfUnZrQ1I3dTgtWlJMRG1RXzlyV2NRdkQyeFJfTlZrZHFISVlsQXBJU0lZSXFBUGxsZFBOVm11U3A2Yk51d0tJTWdiQzNjbjhyN2kxdDhFRGQ1MXZocnVWM3PSAYwBQVVfeXFMUHV3WVljcnp4OTVGZmFuZUtDTFdibUQ5eTlRdlZzNnVITmlhVTNENnByUDlBN29EaXB1S2h6UHRfUDdaQnpHV3lvWjJQY3llZ2FjdVFiVGJBTUwxcVhucXRfbWJMZjh6NmdHWUI4UV9weW9wUDBOY2JucE9ob0dleUlZN1g1ZUM4bnV1eTg?oc=5",
-   "source": "ｄメニューニュース",
-   "category": "world",
-   "lang": "ja",
-   "date": "2026-12-24T01:52:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
-   "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
-   "source": "ITmedia NEWS",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T01:51:08+00:00",
-   "summary": "OpenAIのサム・アルトマンCEOは、最先端AIを監督する米連邦機関の新設をXで提案した。能力上限の設定や「safety case」の提出義務、検査権限を持たせ、将来的には人間に対するAIの「賢さ」にも上限が必要と主張。国際標準の策定も主導させたいとし、自主的な開発減速の現状にも言及した。",
-   "score": 0
-  },
-  {
-   "title": "「Android Auto」がAndroid 9と10のサポートを終了！世界で約2億6,300万台のスマートフォンが使用不能に",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaG0wZUhFbHQ4Vjdhb2R4el9fVjBBR2dwYzFJT25aUmZER3NxMkp1Tm1XUlB4MVY0QUlKMlBPWUFSRm93MjM2Wm5odktwOTNGaWhYZGp1UzJnZDFHMDdJc2g1Ymg5NUFJbEFvcGlhOFp1Ti0wQWVlZHJBaTF6RzZFdzc0STBpNDVa?oc=5",
-   "source": "carview!",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T01:50:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "約3年ぶりに職場復帰したら、AIがコードを書いていた〜AI時代のエンジニアの価値とは〜 - iimon TECH BLOG",
-   "link": "https://tech.iimon.co.jp/entry/2026/12/24",
-   "source": "はてブ テクノロジー",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T01:47:51+00:00",
-   "summary": "こんにちは！iimonでエンジニアをしているmarumaruoです。 本記事は iimon Advent Calendar 2026 の24日目の記事となります🎄✨ はじめに AIはソフトウェア開発の「銀の弾丸」なのか？ ソフトウェア開発とは、知識を獲得する活動である AI時代に改めて問われる「意図と実装のギャップ」 ",
-   "score": 133
-  },
-  {
-   "title": "世界の航空ファンが毎年注目「旅客機をごぼう抜きするサンタクロース」 飛行予定が公開、東京には何時着？",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByVlU4elJKYld4NUZra1BGbi1XSlpXWXVTX2RUZW1LenVkcjNZalZTZGluWGp1OGphaWtvMk95QXJ0VGRNNkRmdEpiX2pRX01iVUlxWThSdGNvZ3U0em9CZEYtMVowbXhTX2U4QUFVTnRqZWNwUFF3NGs2OHVhMUU?oc=5",
-   "source": "Yahoo!ニュース",
-   "category": "world",
-   "lang": "ja",
-   "date": "2026-12-24T01:42:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "スペースＸ、ウクライナでスターリンク速度制限 無許可ドローン利用で",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSlVVVEdWZjhvc1IwQ3JYUHBaYWtTd0FPV3daam16bWEyWm9KeGt1MG9hQThSOGNjaWdlR1Rqc0NVQnB2cU54b2FacnR3LTBfeGxMSkpMY3hBYzFMTjc0ZThqOE1ZY1g1bmk3T0JpNmZOOUxfUXVHZFZfYlFKOFY0dXVn0gGHAUFVX3lxTE4wcUV3SE5FNlA3R3laLVMwTjdTcGg3dGp1UWV3UDYyZFZ0ZEVTaC1DcTdNR0FfcVZPR2NFWTIyMzBjQmpEU3lPZTBnemF6R0Yzcy1CY1FCbFU2UzY0TjRxdC1vY2ZUbUJ4aHAtd0hBRFI0WEduek45dlliTk1DVDlHclZiWV9aOA?oc=5",
-   "source": "ｄメニューニュース",
-   "category": "world",
-   "lang": "ja",
-   "date": "2026-12-24T01:39:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-   "link": "https://news.ycombinator.com/item?id=51031812",
-   "source": "Hacker News",
-   "category": "it",
-   "lang": "en",
-   "date": "2026-12-24T01:38:28+00:00",
-   "summary": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.We've opened numerous support tickets and re",
-   "score": 0
-  },
-  {
-   "title": "JR西日本が2028年3月に運賃値上げへ 北陸新幹線・金沢-東京間は1万5060円に | 石川県のニュース｜MRO北陸放送",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1maE95LXpTeEhNclpGR1czV1pKUU1uWXNkLXViYlZlbUI0Sms2T0hUQVFwMDYwVVlKVzB4U2NHOVY1VGt1SlZwQWhyV2kwd3lBUmtJaDh5MVVqZw?oc=5",
-   "source": "TBS NEWS DIG",
-   "category": "economy",
-   "lang": "ja",
-   "date": "2026-12-24T01:34:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "円安の警告、真摯に受け止めよ 門間一夫氏",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HSHdsb0VWb0FFbkcxZ011cVZJS2ZfelZJR1JpcWZqRmtsR1JwckJKV3ZIZVhDckJDRi16b0d4dzlqM2IxLU9NREVDeFIyVUp2LWx1RHlaRmFfQ3RRQ09BY09tYVZmdThaVHJ3cQ?oc=5",
-   "source": "日本経済新聞",
-   "category": "economy",
-   "lang": "ja",
-   "date": "2026-12-24T01:30:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "トランプ関連の暗号資産企業株からUAE王族が撤退、価値は「74％急落」",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMTGF2Zzh6eWdFbC1lLXl3bVVSOEl2djFleHNtZFNFNi1PemFMVEl3ZlVrV25rVTg0RGdoTGgwMjBMX29INWQwR3pGcDRSUTJQSWxlOWZlT3BnUQ?oc=5",
-   "source": "Forbes JAPAN",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T01:30:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 - レバテックLAB",
-   "link": "https://levtech.jp/media/detail_999/",
-   "source": "はてブ テクノロジー",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T01:22:33+00:00",
-   "summary": "CrystalMark株式会社 代表取締役／ソフトウェア開発者 hiyohiyo（宮崎 典行） 1998年、大学在学中に個人サイト「Crystal Dew World」を開設。卒業後は企業に会社員として勤める傍ら、個人開発者としてストレージ速度測定ソフト「CrystalDiskMark」（2007年）やストレージ健康状",
-   "score": 246
-  },
-  {
-   "title": "コーディングエージェントとライブラリの進化",
-   "link": "https://zenn.dev/sisiodos/articles/25b075a80f269f",
-   "source": "Zenn",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T01:21:11+00:00",
-   "summary": "コーディングエージェントを使って複数のソフトウェアを並行して開発していると、興味深い問題に遭遇する。 エージェントは既存のライブラリを利用するよりも、直接実装することを選ぶ場合がある。 従来、ソフトウェア開発において、ライブラリによるコードの再利用には強い経済的な動機があった。同じ処理を何度も実装することには、人間の時",
-   "score": 0
-  },
-  {
-   "title": "US judge halts Trump administration’s bid to expel Somali refugees",
-   "link": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-   "source": "Al Jazeera",
-   "category": "world",
-   "lang": "en",
-   "date": "2026-12-24T01:12:41+00:00",
-   "summary": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.",
-   "score": 0
-  },
-  {
-   "title": "「全身の若返り」目指す薬、早ければ2027年に臨床試験も AIの助けもあり「予測より40年先行」 ハーバード大教授",
-   "link": "https://japan.cnet.com/article/35256919/",
-   "source": "はてブ テクノロジー",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T01:11:21+00:00",
-   "summary": "研究を始めた当初、老化を逆転させる技術が実現するのは子どもたちの世代になると考えていたという。「少なくとも私が生きている間には実現しないと思っていた。今は人工知能（AI）の助けもあり、私の予測より40年も先を進んでいる」と振り返った。 細胞の「若返り」、どこまで確かめられたのか シンクレア氏らは2023年...",
-   "score": 24
-  },
-  {
-   "title": "Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
-   "source": "はてブ テクノロジー",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T01:09:36+00:00",
-   "summary": "米Anthropicでコーディングエージェント「Claude Code」の開発を担当するボリス・チェルニー氏は12月23日（現地時間）、自身が実践する同ツールの使い方をXで紹介した。チェルニー氏は2026年1月にも自身の使い方を紹介しているが、「今の使い方は1年前とは違う」としている。 紹介された使い方は12個。チェル",
-   "score": 10
-  },
-  {
-   "title": "アップル「iOS 26」のセキュリティ更新を終了か iOS 27へのアップグレードが必要な状況に（アスキー）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vODh4NEZjZ0tEd0ZrdVkydU9jMlNDMHFBNHYwMElKMmV6SFU4Mk9oYWl4amthQ3BzazZ5Q2s3dzViN3cySmNZcW1iZmg1NUcyaUlHeFY4VGp1aHVFRDdwekpGZ2otUHJMZndkTTA3OFRXNm1fMXFHbXc5UzhoV28?oc=5",
-   "source": "Yahoo!ニュース",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T01:05:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "ソースコードとログまで調べる問い合わせ調査エージェントを3ヶ月運用してみた - kickflow Tech Blog",
-   "link": "https://tech.kickflow.co.jp/entry/2026/12/24/100000",
-   "source": "はてブ テクノロジー",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T01:01:12+00:00",
-   "summary": "こんにちは。ワークフロー事業本部 CREの西山です。 kickflowでは、セールスやカスタマーサクセスなどお客様との接点があるビジネスチームと、サポート窓口を担当するテクニカルサポートチームが、お客様から技術的なお問い合わせや課題を受け付けることがあり、CREチームはこれらのお問い合わせや課題を解決する役割を...",
-   "score": 72
-  },
-  {
-   "title": "PR で動く CI の実行時間を約15分から約5分に短縮した取り組み - kickflow Tech Blog",
-   "link": "https://tech.kickflow.co.jp/entry/2026/12/23/110000",
-   "source": "はてブ テクノロジー",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T01:00:55+00:00",
-   "summary": "こんにちは！ kickflow でエンジニアをしている髙橋です 👋 kickflow では、チームの拡大と AI エージェントの活用によって開発が高速化した結果、CI で検証する対象が増え、CI の実行時間が増加していました。 そこで、どのワークフローの完了を待っているのかを計測したうえで、実行時間の短縮に取り組みまし",
-   "score": 22
-  },
-  {
-   "title": "コードを読まずにリプレイスした EC サイトが、エラーを出さずに稼働できた理由を分析してみた - every Tech Blog",
-   "link": "https://tech.every.tv/entry/2026/12/22/201913",
-   "source": "はてブ テクノロジー",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T01:00:08+00:00",
-   "summary": "この記事は every Tech Blog Advent Calendar 2026 の 25 日目の記事です。 目次 はじめに 理由 1: ソフトウェア開発の基本 難しい場面の扱いは、先に決めておく レビューで見つかったことを、ルールとテストに移す 決めたことと、その理由を書き残す 型とテストで守る 理由 2: 事業",
-   "score": 18
-  },
-  {
-   "title": "英国でいじめ 次男に秘伝「水車戦法」で行け！ 一番けんかの強いアフリカ系の子が家に",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSG5zS1Q4cXJkbFhRazhuUFAzZnVuVi04bXNJMThXTlFTem51Y2JsR1ltbFJIbUVsRTB1WEZmWkg3Y2lGZ2NBQmlPTUFZTUdvSDh6Qmk4NmlocEVheWNCT05tUDVIT092MXptTnNqdG9Pb1lLRWFHcFRtOHRhX29MbVBudGJSX004NUtCS0V3di1LNVlFTmVJdnJ3RXZFcy1o?oc=5",
-   "source": "産経ニュース",
-   "category": "science",
-   "lang": "ja",
-   "date": "2026-12-24T01:00:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "アルトマン氏「AIはすでにいくつかの重要な点で人間より賢い」 「質的な変化」に危機感",
-   "link": "https://japan.cnet.com/article/35256917/",
-   "source": "はてブ テクノロジー",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T00:57:11+00:00",
-   "summary": "米OpenAIのサム・アルトマン最高経営責任者（CEO）は12月23日（米国時間）、将来は人間の知能を基準に、AIの「賢さ」に上限を設ける必要があるとの考えを示した。Xへの投稿で、最先端のAI開発を監督する専門機関を米政府内に設けるよう提案した。 米OpenAIのサム・アルトマンCEO。2026年2月20日、インドのニ",
-   "score": 14
-  },
-  {
-   "title": "エキスパート・ジェネラリスト - Martin Fowler's Bliki (ja)",
-   "link": "https://bliki-ja.github.io/ExpertGeneralist",
-   "source": "はてブ テクノロジー",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T00:56:58+00:00",
-   "summary": "コンピュータシステムが高度になるにつれて、深い専門性を持つスペシャリストを重んじる傾向が強まってきた。しかし私たちの見るところ、最も成果を上げる同僚たちは、多くの専門分野にまたがる力を持っている。そこで私たちは、この力を「エキスパート・ジェネラリスト」と呼び、専門分野のスキルと同格に扱うべき第一...",
-   "score": 51
-  },
-  {
-   "title": "3Dモデリングの用語と手法",
-   "link": "https://kotokata.makery.co.jp/modeling",
-   "source": "はてブ テクノロジー",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T00:54:30+00:00",
-   "summary": "基礎どの手法にも出てくる、形の部品と状態を表す言葉。 頂点・辺・面Vertex / Edge / FaceエッジループとエッジリングEdge Loop / Edge RingプリミティブPrimitive法線Normal四角形ポリゴンとNゴンQuads & N-gonsポリゴン数Polygon Count (Low P",
-   "score": 242
-  },
-  {
-   "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
-   "source": "Al Jazeera",
-   "category": "world",
-   "lang": "en",
-   "date": "2026-12-24T00:40:39+00:00",
-   "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
-   "score": 0
-  },
-  {
-   "title": "US and China agree to extend trade truce by six months",
-   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "world",
-   "lang": "en",
-   "date": "2026-12-24T00:39:29+00:00",
-   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-   "score": 0
-  },
-  {
-   "title": "US and China extend trade truce by 6 months, Trump administration says",
-   "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-   "source": "Al Jazeera",
-   "category": "world",
-   "lang": "en",
-   "date": "2026-12-24T00:30:20+00:00",
-   "summary": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
-   "score": 0
-  },
-  {
-   "title": "なぜ正本という表現は好ましくないか",
-   "link": "https://zenn.dev/nuits_jp/articles/2026-12-24-why-avoid-shohon",
-   "source": "はてブ テクノロジー",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T00:27:42+00:00",
-   "summary": "生成AIとソフトウェア開発をしていると、AIが生成する会話やドキュメントの中に「正本」という言葉が頻繁に登場します。 最初は「AI特有の言い回しだし、人間側が慣れればいいか」と思うかもしれません。 しかし、私はソフトウェア開発の文書や会話において、「正本」という表現は安易に受け入れるべきではないと考えて...",
-   "score": 122
-  },
-  {
-   "title": "コードを書くAIから、正しさを検証できるAIへ ― レガシーシステム刷新におけるハーネスエンジニアリングの実践 - Tabelog Tech Blog",
-   "link": "https://tech-blog.tabelog.com/entry/advent-calendar-20261224",
-   "source": "はてブ テクノロジー",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T00:26:00+00:00",
-   "summary": "この記事は食べログAdventCalendar2026の24日目の記事です🎅🎄 はじめに こんにちは。食べログカンパニー 開発本部 技術部 マイクロサービスチームの洪です。食べログの口コミ投稿まわりの処理を、イベント駆動のアーキテクチャへ移す取り組みを担当しています。 最初に1つ問いを置かせてください。 AIエージェン",
-   "score": 10
-  },
-  {
-   "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
-   "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
-   "source": "ITmedia NEWS",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T00:23:21+00:00",
-   "summary": "Cloudflareは、AIエージェントを用いたサイバー攻撃の実態を報告した。インシデント対応チームへの依頼は12月1日以降で3000％増えたという。開発用サイトやエラー情報を足掛かりに侵入する手口を解説したほか、通信の異常をAIで検知して遮断ルールを提案する「Autonomous WAF」も発表した。",
-   "score": 15
-  },
-  {
-   "title": "ニューヨーク周辺で荒天のクリスマス 大雨・強風と沿岸浸水に警戒",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mSjlYN1pIMHkxdzM0SmhFYnRuNE1YZk5ZUi0wU0xsU1F5N2VfeXlkT0h3WERmS3VGai1Vc0pKZDNtWnQ2MHVRZmtJaUMyVTZIRVpkQw?oc=5",
-   "source": "ウェザーニュース",
-   "category": "world",
-   "lang": "ja",
-   "date": "2026-12-24T00:22:00+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "マスク氏ひとりでも可能…｢地球を冷やす技術｣を誰が止めるのか?（プレジデントオンライン）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EaUZyWWdIbWNXbGVoUHY0OXgwN2J3bEdPWF9qbEZHbFAyWGFZbTh5ZjRXSXNlQXNNOGgtVTl3V25OZTFkRzhRc0VvUFFJMXJxYnhPUmFQRlJBUUNkSkQtNHQ3RU1BS0pTWVFCNzkxS3JQQTZrVXZ6Z1lJdHNLWTg?oc=5",
-   "source": "Yahoo!ニュース",
-   "category": "science",
-   "lang": "ja",
-   "date": "2026-12-24T00:15:39+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "負荷試験って何やればいいの？ - freee Developers Hub",
-   "link": "https://developers.freee.co.jp/entry/what-to-do-for-load-testing",
-   "source": "はてブ テクノロジー",
-   "category": "it",
-   "lang": "ja",
-   "date": "2026-12-24T00:15:06+00:00",
-   "summary": "この記事は freee Developers Advent Calendar 2026 の 24 日目の記事です。 はじめまして。権限管理基盤チームでエンジニアをしている sei です。クリスマスイブですが、今日は負荷試験の話をします。 「負荷試験をやることになったけど、何をやればいいの？」 初めて負荷試験を担当したと",
-   "score": 69
-  },
-  {
-   "title": "国連総会、暫定総長にポラード氏任命 トップ不在が長期化の恐れ",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12QjhBQ1c0aUp0WW9hLTJFVjduMU5OUW5DcUNtQVRSVnlCRU41SlRNOHc2WDNpMnptNlZ1cy00YkZYYl9CQ1hQVUQ2dE5Jcm9fd1UxVGRJQUlzYkExZm9reHJQTEM3MWlrYjk3Wg?oc=5",
-   "source": "日本経済新聞",
-   "category": "world",
-   "lang": "ja",
-   "date": "2026-12-24T00:12:10+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "米国の次期下院外交委員長、あの三ばか大将が始めるキューバ侵攻を止める",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOUGI1T1BRYlBZSWJYS1JYUTBkcklpS0dHSGp4Z1VWYzRoeDV6X0U2YU5aZW9FMDBHanBzRVNDNlBLU0tNWGViRDduVlpaQzJma1ZMSFpaZS0ya1ZBZ1F2YWVrNlRPZWlMeFpJTkJla25taEd6dk9QcGc1MkdfMThqRVI5SGJyczNFcFpRZWtIalY1SVVkVGZRZWhWNERRampBb2pzeHB1cGJrcEpxSUhXRW54aXBfeERPTXBZM0RLVUF4aFlFQ2xxWHdkd0xwNXVxcmx3Rm1TN2RjMWpXdnFaQThrTmtqeFFyRE9vSl9HZjhybkNJcXRUVlRFLUxKTDdH?oc=5",
-   "source": "航空万能論GF",
-   "category": "world",
-   "lang": "ja",
-   "date": "2026-12-24T00:08:48+00:00",
-   "summary": "",
-   "score": 0
-  },
-  {
-   "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-   "link": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
-   "source": "Al Jazeera",
-   "category": "world",
-   "lang": "en",
-   "date": "2026-12-24T00:01:20+00:00",
-   "summary": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
    "score": 0
   }
  ]
